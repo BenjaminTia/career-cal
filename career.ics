@@ -2151,4 +2151,40 @@ DESCRIPTION:IEEE eNotice <enotice@enotice.ieee.org>\, subject 'Guest Lectur
  Attending is optional and registering is his.
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:asean-internship-scheme-2027-batch1-apply-due-20270131@hkmu
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:ASEAN Internship Scheme 2027 (Batch 1) - application DUE Sun 31 Jan
+  2027
+DESCRIPTION:HKETO Singapore-run physical internship (min 4 weeks\, May-Aug 
+ 2027) in Brunei\, Cambodia\, Indonesia\, Malaysia\, Singapore\, Thailand o
+ r Timor-Leste\; applicants nominate up to 3 choices and select candidates 
+ are interviewed by host organisations by Apr 2027. HKMU SAO (Student Caree
+ r Development)\, ASEAN Internship Scheme 2027 (Batch 1)\, 30 Nov 2026 15:1
+ 7 HKT\, verbatim: complete the online application form and upload your CV 
+ on or before 31 January 2027 (Sunday). Eligibility primarily full-time loc
+ al undergraduates\; postgraduate and non-local undergraduates may be consi
+ dered at the institutions and hosts discretion\, subject to visa rules. St
+ udent arranges own visa\, air tickets and accommodation. Applying is his.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tai-o-volunteer-elderly-visit-registration-due-20261209@hkmu
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Tai O Volunteer Service: Elderly Visit - registration DUE Wed 9 Dec
+DESCRIPTION:AMS Volunteer Team and NAAC Tai O Elderly Activity Centre visit
+  about 80 elderly households on 2 January 2027 (Saturday)\, 08:20-17:00\, 
+ gathering at AMS Headquarters\; home safety and basic first aid sharing pl
+ us blood pressure\, blood oxygen and blood sugar checks. Quota 10 HKMU stu
+ dents\, Cantonese\, lunch provided\, 3 recognised activity hours. SAO Stud
+ ent Community Engagement\, 30 Nov 2026 12:48 HKT\, verbatim: 报名 https:
+ //hkmu.qualtrics.com/jfe/form/SV_exmmY49jxHoztTE (截止日期：2026年12
+ 月9日)\; shortlisted students notified by email 11 Dec 2026. Registering
+  is his.
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
