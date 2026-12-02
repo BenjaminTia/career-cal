@@ -2187,4 +2187,80 @@ DESCRIPTION:AMS Volunteer Team and NAAC Tai O Elderly Activity Centre visit
   is his.
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:oversea-internship-2027-subsidy-eligibility-20261213@hkmu
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:HKMU Oversea Internship 2027 - apply by Sun 13 Dec for ROA/SSEBR el
+ igibility check (TIME TBC)
+DESCRIPTION:Source: HKMU SAO (Student Career Development) career@hkmu.edu.h
+ k\, "HKMU Oversea Internship Programme 2027 (Japan & New Zealand)"\, Wed 2
+  Dec 2026 18:07 HKT. Verbatim: "Submit the programme application by 13 Dec
+ ember 2026 (Sunday) and the Student Affairs Office will assist in eligibil
+ ity checking for ROA and SSEBR." This is the cutoff for SAO-assisted gover
+ nment subsidy eligibility (Reaching Out Award\, or the Belt and Road schem
+ es)\, NOT the programme deadline: New Zealand closes 17 Jan 2027 23:59\, J
+ apan 12 Feb 2027 23:59. You may apply to ONE programme only\; duplicate ap
+ plications are not considered. No clock time is printed\, so TIME TBC\; su
+ bmitting is his.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:HKMU New Zealand Internship Programme 2027 - application DUE Sun 17
+  Jan 23:59
+DTSTART;TZID=Asia/Hong_Kong:20270117T235900
+DTEND;TZID=Asia/Hong_Kong:20270117T235900
+DTSTAMP:20261202T110509Z
+UID:nz-internship-2027-application-20270117@hkmu
+LOCATION:
+DESCRIPTION:Source: HKMU SAO (Student Career Development) career@hkmu.edu.h
+ k\, "HKMU Oversea Internship Programme 2027 (Japan & New Zealand)"\, Wed 2
+  Dec 2026 18:07 HKT. Verbatim deadline column: "17 January 2027 (Sun). 11:
+ 59pm". Six weeks in Auckland\, 29 May to 10 Jul 2027. Fee HK8\,300 includi
+ ng accommodation\, with a HK5\,000 SAO subsidy paid after satisfactory com
+ pletion\, so airfare\, daily expenses and the Working Holiday Visa fee are
+  his. Apply via the Qualtrics link in the mail with a CV on the SAO templa
+ te (CVs not on the template are rejected)\, a personal statement and a col
+ our photo. Only ONE of the two programmes may be applied to\, and only one
+  submission is allowed. Applying is his.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 2 hours
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:HKMU Japan Internship Programme 2027 - application DUE Fri 12 Feb 2
+ 3:59
+DTSTART;TZID=Asia/Hong_Kong:20270212T235900
+DTEND;TZID=Asia/Hong_Kong:20270212T235900
+DTSTAMP:20261202T110513Z
+UID:japan-internship-2027-application-20270212@hkmu
+LOCATION:Fukuoka\, Japan
+DESCRIPTION:Source: HKMU SAO (Student Career Development) career@hkmu.edu.h
+ k\, "HKMU Oversea Internship Programme 2027 (Japan & New Zealand)"\, Wed 2
+  Dec 2026 18:07 HKT. Verbatim deadline column: "12 February 2027 (Fri)\, 1
+ 1:59pm". Five weeks in Fukuoka\, 27 Jun to 31 Jul 2027. Fee JPY540\,000 in
+ cluding accommodation\, with a JPY200\,000 SAO subsidy\, so about JPY340\,
+ 000 plus airfare\, daily expenses and any visa fee are his. Apply via the 
+ Qualtrics link in the mail with a colour photo and short essays on the SAO
+  template. Only ONE of the two programmes may be applied to. Japanese is a
+ n advantage\, not required. Applying is his.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 2 hours
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
 END:VCALENDAR
