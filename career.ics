@@ -2263,4 +2263,21 @@ DESCRIPTION:Tomorrow
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:ses-2026-symposium-20261210@benjamintia
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261213
+SUMMARY:SES 2026 International Symposium (free HKSEC ticket\, code SES26CUH
+ K)
+DESCRIPTION:19th Social Enterprise Summit International Symposium\, 10-12 D
+ ec 2026. Free ticket for HKSEC 26-27 Challengers with code SES26CUHK at se
+ s.org.hk/international-symposium/year-2026/registration/. Thu 10 and Fri 1
+ 1 Dec at HKCEC (S421 and S428)\; Sat 12 Dec moves to Cyberport\, Function 
+ Room 1-3 Core E and Sea View Concourse Core F. Thursday opens 14:00 with K
+ eynote Speeches and Asia Dialogue 14:30-16:10 and the Award Presentation 1
+ 6:50-18:00\; Saturday carries the AI for All sessions 10:00-12:15. Registr
+ ation is his to complete.
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
