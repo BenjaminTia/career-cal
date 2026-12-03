@@ -1965,11 +1965,15 @@ SUMMARY:HKMU Japan Internship Programme 2027 - online briefing (Zoom\, 15:0
  0-16:00)
 DESCRIPTION:Online briefing session for the HKMU Japan Internship Programme
   2027\, Fri 4 Dec 2026 15:00-16:00\, Zoom\, language English. Agenda: prog
- ramme introduction\, application details\, Q&A. Zoom details are released 
- to registrants after registering (registration closes Sun 29 Nov 2026 - th
- e mail prints the date only\, no closing hour). The programme application 
- itself opens after the briefing. Source: HKMU SAO (Student Career Developm
- ent) career@hkmu.edu.hk\, 19 Nov 2026 15:26 HKT.
+ ramme introduction\, application details\, Q&A. The 3 Dec 2026 re-issued i
+ nvitation prints the Zoom join link and passcode directly for this session
+ \, so access no longer depends on the 29 Nov registration\; the link is ke
+ pt out of this public feed - join from that mail. CLASH: the COMP 3500SEF 
+ Group 9 Team A presentation recording is booked the same day 15:00-17:00. 
+ Programme application itself is DUE Fri 12 Feb 2027 23:59\, with the ROA/S
+ SEBR check cutoff Sun 13 Dec 2026. Source: HKMU SAO (Student Career Develo
+ pment) career@hkmu.edu.hk\, RE: HKMU Overseas Internship Programme 2027 (J
+ apan & New Zealand)\, 3 Dec 2026 15:00 HKT.
 CATEGORIES:Internship
 LOCATION:Zoom
 TRANSP:TRANSPARENT
@@ -2278,6 +2282,51 @@ DESCRIPTION:19th Social Enterprise Summit International Symposium\, 10-12 D
  eynote Speeches and Asia Dialogue 14:30-16:10 and the Award Presentation 1
  6:50-18:00\; Saturday carries the AI for All sessions 10:00-12:15. Registr
  ation is his to complete.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:HKMU New Zealand Internship Programme 2027 - online info session (Z
+ oom\, 15:00-16:00)
+DTSTART;TZID=Asia/Hong_Kong:20261211T150000
+DTEND;TZID=Asia/Hong_Kong:20261211T160000
+DTSTAMP:20261203T110313Z
+UID:nz-internship-2027-info-session-20261211@hkmu
+LOCATION:Zoom
+DESCRIPTION:Online information session for the HKMU New Zealand Internship 
+ Programme 2027\, Fri 11 Dec 2026 15:00-16:00\, Zoom\, language English. Re
+ gistration required by Wed 9 Dec (separate marker)\; the mail says Zoom de
+ tails go to registrants by 10 Dec 2026. He decided on 2 Dec 2026 to apply 
+ to the Japan programme\, so this session is informational. Source: HKMU SA
+ O (Student Career Development) career@hkmu.edu.hk\, RE: HKMU Overseas Inte
+ rnship Programme 2027 (Japan & New Zealand)\, 3 Dec 2026 15:00 HKT.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 2 hours
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nz-internship-2027-briefing-reg-20261209@hkmu
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:HKMU New Zealand Internship Programme 2027 - briefing registration 
+ DUE Wed 9 Dec
+DESCRIPTION:Registration deadline for the HKMU New Zealand Internship Progr
+ amme 2027 online information session (session is Fri 11 Dec 2026\, 15:00-1
+ 6:00\, separate marker). Mail prints the date only\, no time: Registration
+  / Deadline: 9 December 2026 (Wed). The same mail prints one registration 
+ row and one deadline\; it sits under the New Zealand session column and st
+ ates Zoom details go to registrants by 10 Dec\, while the Japan session on
+  4 Dec uses a link printed directly in the same mail\, so this deadline is
+  read as the NZ session's. He is applying to the Japan programme. Source: 
+ HKMU SAO (Student Career Development) career@hkmu.edu.hk\, RE: HKMU Overse
+ as Internship Programme 2027 (Japan & New Zealand)\, 3 Dec 2026 15:00 HKT.
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
