@@ -1917,8 +1917,7 @@ UID:career-cigna-healthnext-apply-20261211@hkmu
 DTSTAMP:20261118T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:Cigna Healthcare x JA HealthNext Challenge 2026/27 - application DU
- E Fri 11 Dec
+SUMMARY:HealthNext - form CLOSED\; published application deadline 11 Dec
 DESCRIPTION:HKMU SAO (Student Entrepreneurship) <saomc@hkmu.edu.hk>\, subje
  ct "Cigna Healthcare x JA HealthNext Challenge 2026/27 - Applications now 
  Open! | 現正接受報名！"\, received Wed 18 Nov 2026 14:06 HKT. Verba
@@ -1931,7 +1930,12 @@ DESCRIPTION:HKMU SAO (Student Entrepreneurship) <saomc@hkmu.edu.hk>\, subje
  hour is printed\, so this is an all-day deadline marker - TIME TBC\, not t
  he form own close. This mail is the full brief\; the 7 Nov SAO Career Week
  ly table row carried only the date. 11 Dec falls inside the 7-27 Dec exam 
- period\, and a team of 4-6 is needed. Applying is his.
+ period\, and a team of 4-6 is needed. Applying is his. LIVE STATUS checked
+  5 Dec 2026: linked form https://forms.gle/tcbGETfRXQftLUXe7 says "The app
+ lication is now closed." Organiser page https://jahk.org/program-overviews
+ /healthnext-challenge/ still says 11 Dec 2026 application deadline. Closur
+ e does not establish a changed deadline\; check with organiser. Team decis
+ ion pending\; no submission or acceptance confirmed.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2071,20 +2075,23 @@ UID:aigc-kowloon-city-30a-registration-20261215@hkmu
 DTSTAMP:20261124T000000Z
 DTSTART;TZID=Asia/Hong_Kong:20261215T235900
 DTEND;TZID=Asia/Hong_Kong:20261215T235900
-SUMMARY:AIGC 九龍城故事 short-film programme (30A) - registration DUE 
- Tue 15 Dec 23:59
+SUMMARY:AIGC 九龍城故事 - 15 Dec email / 26 Dec form deadline conflict
 DESCRIPTION:HKMU SAO (Student Entrepreneurship) <saomc@hkmu.edu.hk>\, "【H
  K$6\,000冠軍獎金】《九龍城故事》AIGC 青年影像創作及人
  才培育 30A 計劃"\, received Tue 24 Nov 2026 16:08 HKT\, Chinese only.
   Registration close\, verbatim: 「報名截止：2026 年 12月 15 日\, 
  23:59」\, printed under 「重要日期（暫定）」 (dates provisional
  ). Open to full-time students at HK tertiary institutions\; teams of exact
- ly 3 (individual entry accepted with organiser cross-discipline matching).
-  Selected teams get 6-8 weeks of free weekend AIGC training in Jan-Feb 202
- 7\, commercial AI tool accounts plus compute\, and the champion of each th
- eme takes HK$6\,000 cash\; screening Jul 2027. Sign-up: https://tally.so/r
- /X5rZDP. Optional for him - competition entry in his AI-video lane\, not a
-  coursework item. Registering is his own.
+ ly 3 (24 Nov email allows individual entry with organiser matching or a se
+ lf-formed team\; live form requires a self-formed team of exactly 3\; indi
+ vidual entry is unconfirmed). Selected teams get 6-8 weeks of free weekend
+  AIGC training in Jan-Feb 2027\, commercial AI tool accounts plus compute\
+ , and the champion of each theme takes HK$6\,000 cash\; screening Jul 2027
+ . Sign-up: https://tally.so/r/X5rZDP. Optional for him - competition entry
+  in his AI-video lane\, not a coursework item. Registering is his own. SOU
+ RCE CONFLICT checked 5 Dec 2026: SAO 24 Nov email states provisional 15 De
+ c 23:59\; live form https://tally.so/r/X5rZDP states 26 Dec 2026 23:59. Ea
+ rlier 15 Dec retained until resolved.
 CATEGORIES:AI
 TRANSP:TRANSPARENT
 END:VEVENT
