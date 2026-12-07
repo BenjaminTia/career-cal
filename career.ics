@@ -573,17 +573,18 @@ DESCRIPTION:HK$270,000 pool for joint student projects run by full-time stu
  on form plus detailed proposal and budget.
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:InnoX Winter 2027 — optional application deadline (TIME TBC)
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+DTSTAMP:20261207T101958Z
 UID:3e07e87c76eb9e5c0a950d5f996a14f5@hkmu
-DTSTAMP:20261002T131757Z
-DTSTART;TZID=Asia/Hong_Kong:20261212T235900
-DTEND;TZID=Asia/Hong_Kong:20261212T235900
-SUMMARY:InnoX Entrepreneurship Camp 2027 (Winter) — application DUE 12 De
- c
-DESCRIPTION:AI hardware theme. Training 3-25 Jan 2027 full-day on site incl
- uding a one-week GBA visit, Pitch Day 25 Jan, 50 selected. Rolling admissi
- on with interviews, so applying early is better. Application form: hkxfoun
- dation.org (check it is live before relying on it).
-URL:https://www.hkxfoundation.org/innoxcamp
+DESCRIPTION:Poster states 12 December 2026\; no closing time specified. Fo
+ rm displayed application fields on 7 December\; capacity not verified. Opt
+ ional\; application not submitted\; acceptance unconfirmed. Form: https://
+ us21.list-manage.com/survey?u=427ae9ef635071b2475c55eb2&id=24f9015416&attr
+ ibution=false
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ieeextreme-masterclass-2026@hkmu
@@ -2327,6 +2328,53 @@ DESCRIPTION:Registration deadline for the HKMU New Zealand Internship Progr
   read as the NZ session's. He is applying to the Japan programme. Source: 
  HKMU SAO (Student Career Development) career@hkmu.edu.hk\, RE: HKMU Overse
  as Internship Programme 2027 (Japan & New Zealand)\, 3 Dec 2026 15:00 HKT.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:InnoX Winter Camp — Hong Kong phase (optional\; unconfirmed)
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270109
+DTSTAMP:20261207T101958Z
+UID:innox-2027-phase-hk-jan03@career-cal
+DESCRIPTION:Poster-confirmed date\; time TBC. Optional\; application not s
+ ubmitted and acceptance not confirmed.
+LOCATION:HK InnoCentre
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:InnoX Winter Camp — Dongguan phase (optional\; unconfirmed)
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270117
+DTSTAMP:20261207T101958Z
+UID:innox-2027-phase-dongguan-jan10@career-cal
+DESCRIPTION:Poster-confirmed date\; time TBC. Optional\; application not s
+ ubmitted and acceptance not confirmed.
+LOCATION:Songshan Lake\, Dongguan
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:InnoX Winter Camp — Hong Kong phase (optional\; unconfirmed)
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270123
+DTSTAMP:20261207T101958Z
+UID:innox-2027-phase-hk-jan18@career-cal
+DESCRIPTION:Poster-confirmed date\; time TBC. Optional\; application not s
+ ubmitted and acceptance not confirmed.
+LOCATION:HK InnoCentre
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:InnoX Winter Camp — pitch day (optional\; unconfirmed)
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+DTSTAMP:20261207T101958Z
+UID:innox-2027-pitch-jan25@career-cal
+DESCRIPTION:Poster-confirmed date\; time TBC. Optional\; application not s
+ ubmitted and acceptance not confirmed.
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
