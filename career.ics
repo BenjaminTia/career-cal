@@ -2377,4 +2377,19 @@ DESCRIPTION:Poster-confirmed date\; time TBC. Optional\; application not s
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:mbzuai-mgrip-apply-20270228@hkmu
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:MBZUAI Global Research Internship 2027 — APPLY DUE (28 Feb)
+DESCRIPTION:MBZUAI Global Research Internship Program (MGRIP)\, formerly UG
+ RIP. Fully funded four-week residential research internship in Masdar City
+ \, Abu Dhabi\; research areas include robotics. Application window reporte
+ d as 1 Jan 2027 to 28 Feb 2027 from the page's key-dates module. Caveat: t
+ he live page blocks automated rendering\, so the dates come from the searc
+ h index of the official page and need confirming at mbzuai.ac.ae before re
+ lying on them. Source checked 8 December 2026.
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
