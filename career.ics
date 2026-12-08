@@ -585,11 +585,9 @@ DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 DTSTAMP:20261207T101958Z
 UID:3e07e87c76eb9e5c0a950d5f996a14f5@hkmu
-DESCRIPTION:Poster states 12 December 2026\; no closing time specified. Fo
- rm displayed application fields on 7 December\; capacity not verified. Opt
- ional\; application not submitted\; acceptance unconfirmed. Form: https://
- us21.list-manage.com/survey?u=427ae9ef635071b2475c55eb2&id=24f9015416&attr
- ibution=false
+DESCRIPTION:Published poster application date: 12 December\, cutoff hour no
+ t stated. Separate from interview scheduling. See official programme: http
+ s://www.hkxfoundation.org/innoxcamp.
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2343,8 +2341,8 @@ DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270109
 DTSTAMP:20261207T101958Z
 UID:innox-2027-phase-hk-jan03@career-cal
-DESCRIPTION:Poster-confirmed date\; time TBC. Optional\; application not s
- ubmitted and acceptance not confirmed.
+DESCRIPTION:Dates verified against the organiser poster. Participation is o
+ ptional and unconfirmed. See https://www.hkxfoundation.org/innoxcamp.
 LOCATION:HK InnoCentre
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -2355,8 +2353,8 @@ DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270117
 DTSTAMP:20261207T101958Z
 UID:innox-2027-phase-dongguan-jan10@career-cal
-DESCRIPTION:Poster-confirmed date\; time TBC. Optional\; application not s
- ubmitted and acceptance not confirmed.
+DESCRIPTION:Dates verified against the organiser poster. Participation is o
+ ptional and unconfirmed. See https://www.hkxfoundation.org/innoxcamp.
 LOCATION:Songshan Lake\, Dongguan
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -2367,8 +2365,8 @@ DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270123
 DTSTAMP:20261207T101958Z
 UID:innox-2027-phase-hk-jan18@career-cal
-DESCRIPTION:Poster-confirmed date\; time TBC. Optional\; application not s
- ubmitted and acceptance not confirmed.
+DESCRIPTION:Dates verified against the organiser poster. Participation is o
+ ptional and unconfirmed. See https://www.hkxfoundation.org/innoxcamp.
 LOCATION:HK InnoCentre
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -2379,8 +2377,8 @@ DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 DTSTAMP:20261207T101958Z
 UID:innox-2027-pitch-jan25@career-cal
-DESCRIPTION:Poster-confirmed date\; time TBC. Optional\; application not s
- ubmitted and acceptance not confirmed.
+DESCRIPTION:Dates verified against the organiser poster. Participation is o
+ ptional and unconfirmed. See https://www.hkxfoundation.org/innoxcamp.
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2629,6 +2627,18 @@ DESCRIPTION:HKMU Career Weekly Update dated 28 Nov lists 11 Dec as applicat
  ion deadline\; no hour is stated. Seats and attendance unconfirmed. Regist
  er sooner: https://hkstp.wufoo.com/forms/registration-of-hkstp-mixer-p171d
  w1u01tt3a7/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:innox-winter-2027-interview-last-day@career-cal
+DTSTAMP:20261208T170731Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:InnoX Winter Camp: final interview day (no booking)
+DESCRIPTION:Organiser interview notice dated 8 December states: The final i
+ nterview day is 17 December. No additional interview slots will be made av
+ ailable. This is the last day of the interview window\, not a confirmed sl
+ ot or a booking cutoff hour. Book earlier if intending to interview.
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
