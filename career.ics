@@ -2392,4 +2392,72 @@ DESCRIPTION:MBZUAI Global Research Internship Program (MGRIP)\, formerly UG
  lying on them. Source checked 8 December 2026.
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Winter break: IBM SkillsBuild AI Fundamentals (Credly badge) 1400-1
+ 600
+DTSTART;TZID=Asia/Hong_Kong:20261228T140000
+DTEND;TZID=Asia/Hong_Kong:20261228T160000
+DTSTAMP:20261208T100312Z
+UID:cert-ibm-skillsbuild-ai-fundamentals-20261228@benjamintia
+LOCATION:Home study\, Hong Kong
+DESCRIPTION:Self-study block for the IBM SkillsBuild AI Fundamentals course
+ \, which issues a Credly badge on completion. Free course. Chosen because 
+ it is the one free badge worth listing on a CV. Two hours is an allowance\
+ , not an official session time.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 2 hours
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Winter break: NVIDIA DLI deep learning course 1000-1230
+DTSTART;TZID=Asia/Hong_Kong:20261230T100000
+DTEND;TZID=Asia/Hong_Kong:20261230T123000
+DTSTAMP:20261208T100321Z
+UID:cert-nvidia-dli-deep-learning-20261230@benjamintia
+LOCATION:Home study\, Hong Kong
+DESCRIPTION:Self-study block for an NVIDIA Deep Learning Institute self-pac
+ ed course. NVIDIA issues a DLI certificate for select self-paced courses\,
+  so pick one of the certificate-bearing ones when enrolling on learn.nvidi
+ a.com. Free. Two and a half hours is an allowance\, not an official sessio
+ n time.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 2 hours
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Winter break: ROS 2 short course + demo on SCORPIO 1000-1230
+DTSTART;TZID=Asia/Hong_Kong:20270102T100000
+DTEND;TZID=Asia/Hong_Kong:20270102T123000
+DTSTAMP:20261208T100329Z
+UID:cert-ros2-scorpio-demo-20270102@benjamintia
+LOCATION:Home study\, Hong Kong
+DESCRIPTION:Self-study block for a ROS 2 course\, then record a short demo 
+ driving the SCORPIO quadruped. The recording is the point: a certificate a
+ lone is weak\, a working demo is what gets mentioned in an interview. Two 
+ and a half hours is an allowance\, not an official session time.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 2 hours
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
 END:VCALENDAR
