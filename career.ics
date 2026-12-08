@@ -2479,4 +2479,137 @@ DESCRIPTION:Tentatively scheduled in the 8 Dec hardware chat. End time and
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:hksec-2026-27-semifinal-confirm@benjamintia
+DTSTAMP:20261208T132735Z
+DTSTART;TZID=Asia/Hong_Kong:20261215T170000
+SUMMARY:HKSEC: Confirmation and venture profile DUE 17:00
+DESCRIPTION:Team deadline. Final guidelines also list the domain applicatio
+ n\; announcement says details will follow. Source: 8 Dec 2026 organiser an
+ nouncement or attached final guidelines.
+END:VEVENT
+BEGIN:VEVENT
+UID:hksec-2026-27-semifinal-register-workshop-mixer@benjamintia
+DTSTAMP:20261208T132735Z
+DTSTART;TZID=Asia/Hong_Kong:20261216T120000
+SUMMARY:HKSEC: Workshop and mixer registration DUE 12:00
+DESCRIPTION:Individual registration\; no seat assumed. https://forms.gle/nM
+ cwBMrYs7hGjNcv5 Source: 8 Dec 2026 organiser announcement or attached fina
+ l guidelines.
+END:VEVENT
+BEGIN:VEVENT
+UID:hksec-2026-27-semifinal-workshop2@benjamintia
+DTSTAMP:20261208T132735Z
+DTSTART;TZID=Asia/Hong_Kong:20261219T100000
+DTEND;TZID=Asia/Hong_Kong:20261219T180000
+SUMMARY:HKSEC: Training Workshop 2 (attendance unconfirmed)
+DESCRIPTION:Check-in opens 09:30. Team representation required\; individual
+  attendance unconfirmed. Source: 8 Dec 2026 organiser announcement or atta
+ ched final guidelines.
+LOCATION:United Conference Centre\, Admiralty
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hksec-2026-27-semifinal-mixer2@benjamintia
+DTSTAMP:20261208T132735Z
+DTSTART;TZID=Asia/Hong_Kong:20261219T183000
+DTEND;TZID=Asia/Hong_Kong:20261219T203000
+SUMMARY:HKSEC: Mixer Gathering 2 (attendance unconfirmed)
+DESCRIPTION:Check-in opens 18:00. Team representation required\; individual
+  attendance unconfirmed. Source: 8 Dec 2026 organiser announcement or atta
+ ched final guidelines.
+LOCATION:United Conference Centre\, Admiralty
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hksec-2026-27-semifinal-coach-book@benjamintia
+DTSTAMP:20261208T132735Z
+DTSTART;TZID=Asia/Hong_Kong:20270104T120000
+SUMMARY:HKSEC: Team coaching booking DUE 12:00
+DESCRIPTION:One booking per team\; no personal booking assumed. Source: 8 D
+ ec 2026 organiser announcement or attached final guidelines.
+END:VEVENT
+BEGIN:VEVENT
+UID:hksec-2026-27-semifinal-first-docs@benjamintia
+DTSTAMP:20261208T132735Z
+DTSTART;TZID=Asia/Hong_Kong:20270104T170000
+SUMMARY:HKSEC: Semi-final documents DUE 17:00
+DESCRIPTION:Team submission cutoff for the rehearsal. Source: 8 Dec 2026 or
+ ganiser announcement or attached final guidelines.
+END:VEVENT
+BEGIN:VEVENT
+UID:hksec-2026-27-semifinal-coach-window@benjamintia
+DTSTAMP:20261208T132735Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270116
+SUMMARY:HKSEC: Coaching window (one slot\; time TBC)
+DESCRIPTION:11 to 15 January. One 20-minute team slot\; no booking or perso
+ nal attendance assumed. Source: 8 Dec 2026 organiser announcement or attac
+ hed final guidelines.
+LOCATION:Zoom
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hksec-2026-27-semifinal-rehearsal@benjamintia
+DTSTAMP:20261208T132735Z
+DTSTART;TZID=Asia/Hong_Kong:20270123T093000
+DTEND;TZID=Asia/Hong_Kong:20270123T131500
+SUMMARY:HKSEC: Presentation rehearsal 09:30–13:15
+DESCRIPTION:Organiser schedule. Compulsory for confirmed semi-final roster 
+ members. Source: 8 Dec 2026 organiser announcement or attached final guide
+ lines.
+LOCATION:Zoom
+END:VEVENT
+BEGIN:VEVENT
+UID:hksec-2026-27-semifinal-website@benjamintia
+DTSTAMP:20261208T132735Z
+DTSTART;TZID=Asia/Hong_Kong:20270201T170000
+SUMMARY:HKSEC: Team website DUE 17:00
+DESCRIPTION:Final semi-final guidelines p. 2 give this website deadline. So
+ urce: 8 Dec 2026 organiser announcement or attached final guidelines.
+END:VEVENT
+BEGIN:VEVENT
+UID:hksec-2026-27-semifinal-rev-docs@benjamintia
+DTSTAMP:20261208T132735Z
+DTSTART;TZID=Asia/Hong_Kong:20270224T170000
+SUMMARY:HKSEC: Improved semi-final documents DUE 17:00
+DESCRIPTION:Team submission cutoff. Source: 8 Dec 2026 organiser announceme
+ nt or attached final guidelines.
+END:VEVENT
+BEGIN:VEVENT
+UID:hksec-2026-27-semifinal-presentation@benjamintia
+DTSTAMP:20261208T132735Z
+DTSTART;TZID=Asia/Hong_Kong:20270227T093000
+DTEND;TZID=Asia/Hong_Kong:20270227T131500
+SUMMARY:HKSEC: Semi-final presentation 09:30–13:15
+DESCRIPTION:Organiser schedule. Compulsory for confirmed semi-final roster 
+ members. Source: 8 Dec 2026 organiser announcement or attached final guide
+ lines.
+LOCATION:Zoom
+END:VEVENT
+BEGIN:VEVENT
+UID:hksec-2026-27-semifinal-grand-final@benjamintia
+DTSTAMP:20261208T132735Z
+DTSTART;TZID=Asia/Hong_Kong:20270403T100000
+DTEND;TZID=Asia/Hong_Kong:20270403T170000
+SUMMARY:HKSEC: Grand Final (if shortlisted)
+DESCRIPTION:Conditional team milestone only. Source: 8 Dec 2026 organiser a
+ nnouncement or attached final guidelines.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hksec-2026-27-semifinal-shop-voucher@benjamintia
+DTSTAMP:20261208T132735Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:HKSEC: Optional shop voucher request DUE (time TBC)
+DESCRIPTION:Optional team offer. No cutoff hour stated\; no request made. S
+ ource: 8 Dec 2026 organiser announcement or attached final guidelines.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
