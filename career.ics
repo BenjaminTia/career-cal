@@ -265,12 +265,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ce42b07975f2783286d43d7f3c82d98b@hkmu
 DTSTAMP:20260925T170000Z
-DTSTART;TZID=Asia/Hong_Kong:20261211
-DTEND;TZID=Asia/Hong_Kong:20261212
-SUMMARY:Techathon+ HKSTP Mixer (team-forming)
-DESCRIPTION:HKSTP mixer before the January submission window. Source: hktec
- hathon.com key dates (read 25 Sep 2026).
+DTSTART;TZID=Asia/Hong_Kong:20261211T170000
+DTEND;TZID=Asia/Hong_Kong:20261211T193000
+SUMMARY:Techathon+ HKSTP Mixer 17:00-19:30 (attendance unconfirmed)
+DESCRIPTION:Check-in opens 16:30 HKT. Individual RSVP\, not a confirmed sea
+ t. English pitching session and networking. https://hkstp.wufoo.com/forms/
+ registration-of-hkstp-mixer-p171dw1u01tt3a7/ Source: HKSTP event page http
+ s://www.hktechathon.com/en/resources/view/41 and official RSVP form. HKMU 
+ career digest lists 11 Dec as the application deadline\, cutoff hour not s
+ tated.
 CATEGORIES:Techathon
+LOCATION:Chamber 3\, G/F\, InnoCentre\, 72 Tat Chee Avenue\, Kowloon Tong
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:21dd39e9091fc446e851f95e6ce7bb1f@hkmu
@@ -2610,6 +2617,18 @@ SUMMARY:HKSEC: Optional shop voucher request DUE (time TBC)
 DESCRIPTION:Optional team offer. No cutoff hour stated\; no request made. S
  ource: 8 Dec 2026 organiser announcement or attached final guidelines.
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hkstp-techathon-mixer-rsvp-20261211@benjamintia
+DTSTAMP:20261208T150934Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Techathon+ HKSTP Mixer RSVP DUE (TIME TBC)
+DESCRIPTION:HKMU Career Weekly Update dated 28 Nov lists 11 Dec as applicat
+ ion deadline\; no hour is stated. Seats and attendance unconfirmed. Regist
+ er sooner: https://hkstp.wufoo.com/forms/registration-of-hkstp-mixer-p171d
+ w1u01tt3a7/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
