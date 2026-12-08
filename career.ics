@@ -2460,4 +2460,23 @@ DESCRIPTION:Tomorrow
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:techathon-hardware-budget-20261223@benjamintia
+DTSTAMP:20261208T131636Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Techathon+ hardware budget versions target (time TBC)
+DESCRIPTION:Internal team target from the 8 Dec hardware chat. Review the p
+ arts list and prepare two budget scenarios. No cutoff time given.
+END:VEVENT
+BEGIN:VEVENT
+UID:techathon-hardware-review-20261229@benjamintia
+DTSTAMP:20261208T131636Z
+DTSTART;TZID=Asia/Hong_Kong:20261229T190000
+SUMMARY:Techathon+ hardware review (tentative\, 19:00)
+DESCRIPTION:Tentatively scheduled in the 8 Dec hardware chat. End time and 
+ meeting link not confirmed.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
