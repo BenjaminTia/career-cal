@@ -2634,11 +2634,28 @@ UID:innox-winter-2027-interview-last-day@career-cal
 DTSTAMP:20261208T170731Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-SUMMARY:InnoX Winter Camp: final interview day (no booking)
-DESCRIPTION:Organiser interview notice dated 8 December states: The final i
- nterview day is 17 December. No additional interview slots will be made av
- ailable. This is the last day of the interview window\, not a confirmed sl
- ot or a booking cutoff hour. Book earlier if intending to interview.
+SUMMARY:InnoX Winter Camp: final interview day (general)
+DESCRIPTION:Organiser-wide last interview date. Not a personal appointment.
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:InnoX Winter Camp interview 15:00–15:20
+DTSTART;TZID=Asia/Hong_Kong:20261214T150000
+DTEND;TZID=Asia/Hong_Kong:20261214T152000
+DTSTAMP:20261208T172525Z
+UID:innox-winter-2027-interview-booked@career-cal
+LOCATION:Online
+DESCRIPTION:Booked appointment confirmed by the organiser through Google Ca
+ lendar. Check your confirmation email for joining details.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 2 hours
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+TRIGGER:-P1D
+END:VALARM
 END:VEVENT
 END:VCALENDAR
