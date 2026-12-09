@@ -2664,14 +2664,16 @@ DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270117
 SUMMARY:Cyberport Career Fair 2027 (CCF 2027) (pre-registration required\; 
-CATEGORIES:Career Fair
  attendance unconfirmed)
+CATEGORIES:Career Fair
 DESCRIPTION:Source: HKMU SAO (Student Career Development)\, “Cyberport Ca
  reer Fair 2027 / 數碼港互動招聘博覽 2027”\, received 8 Dec 2026
   12:00 HKT. “Dates: 15–16 January 2027 (Friday & Saturday)”\; “Ven
  ue: Cyberport 5\, Pok Fu Lam\, Hong Kong”\; “Admission: Free of charge
-  (Pre-registration required).” Times and registration cutoff not stated\
- ; no registration made.
+  (Pre-registration required).” Official programme: Day 1 Main Stage 10:0
+ 0–17:00 and Mini Stage 12:00–17:00\; Day 2 Mini Stage 12:00–17:00 (H
+ KT). Overall fair attendance hours remain unstated\; TIME TBC. Registratio
+ n cutoff not stated\; no registration made.
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
