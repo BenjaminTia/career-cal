@@ -2676,4 +2676,20 @@ DESCRIPTION:Source: HKMU SAO (Student Career Development)\, “Cyberport Ca
  n cutoff not stated\; no registration made.
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:hkmu-marathon-helper-2027-apply-20261231@hkmu
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:HKMU Marathon 2027 Student Helper - DUE 31 Dec (HK$75/hr)
+CATEGORIES:Paid campus job
+DESCRIPTION:Source: HKMU SAO Career Weekly (Student Career Development)\, 
+ “Career Weekly Update: Job Opportunities & Other External Opportunities
+ ”\, received 5 Dec 2026 09:01 HKT. “Student Helper at Standard Charter
+ ed Hong Kong Marathon 2027 (HKMU DAAO)”\; “31/12/2026”\; “$75/hour
+ .” Official HKMU Internship Lab 2.0 page: current full-time undergraduat
+ e students are eligible\; subsidy HK$75/hour. Shift details not stated. Ap
+ plication deadline time not stated\; TIME TBC. No application made.
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
