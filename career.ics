@@ -2811,4 +2811,165 @@ DESCRIPTION:Projected for Sept 2028 entry. Verified 2027-28 intake: clearin
  ine - Sept 2028 entry.md
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:hsbc-hk-scholarship-2027-apply-20261216@career-cal
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:HSBC Hong Kong Scholarship 2026/27 - application DUE Wed 16 Dec (TI
+ ME TBC)
+DESCRIPTION:SAO (Scholarships) <sao_sch@hkmu.edu.hk>\, subject "(Deadline 1
+ 6 Dec) HSBC Hong Kong Scholarship 2026/27"\, received 9 Dec 2026 10:38 HKT
+  (reminder of the 20 Nov call for applications). Verbatim: "Application De
+ adline 16 December 2026 (Wednesday)". Six awards of HK0\,000 for students 
+ in any year of study\; HKMU may nominate up to 12. Date only\, no clock ti
+ me printed (TIME TBC). No application made.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shantou-chaoshan-programme-reg-20261221@career-cal
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Shantou University 潮汕 programme (萬人計劃 2027) - registrat
+ ion DUE Mon 21 Dec (TIME TBC)
+DESCRIPTION:Mainland and International Affairs Office <mia@hkmu.edu.hk>\, 
+ 「【萬人計劃 2027】汕頭大學研學實習項目_現正接受報
+ 名」\, received 9 Dec 2026 17:39 HKT. Verbatim: 「截止報名日期：
+ 2026年12月21日（一）」. Programme 4-10 Jan 2027 (7 days) at Shantou
+  University\; travel to and from the Shantou meeting point self-arranged a
+ nd self-funded\, local transport and board covered by the university\; ful
+ l-time students only. Eligibility for this applicant not yet established. 
+ Registration only\; no application made.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:breathe-in-forest-reg-20261223@career-cal
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Breathe In Forest 森呼吸 forest bathing - registration DUE Wed 2
+ 3 Dec (TIME TBC)
+DESCRIPTION:SAO (Support for Special Educational Needs) <sao_sen@hkmu.edu.h
+ k>\, 「[Apply Now 請即報名] Breathe In Forest 森呼吸 ‧ 慢活森
+ 林浴」\, received 9 Dec 2026 15:36 HKT. Verbatim: 「Deadline截止日
+ 期：23 December 2026 (Wednesday)」. Event Fri 8 Jan 2027 14:00-17:00\, 
+ Lung Fu Shan Country Park\, free\, 15 places first-come-first-served\, no 
+ experience or fitness needed. Registration deadline marker only\; no regis
+ tration made.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gba-youth-business-exchange-tour-app-20261223@career-cal
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:GBA youth business exchange tour 灣商匯聚·義見未來 - appli
+ cation DUE Wed 23 Dec (TIME TBC)
+DESCRIPTION:HKMU SAO (Student Career Development) <career@hkmu.edu.hk>\, Ca
+ reer Weekly Update\, received 5 Dec 2026 09:01 HKT\, external opportunitie
+ s table row: 「大灣區青年商務協會「灣商匯聚·義見未來
+ 」交流團」. Row prints 26/02/2026 (posting) and 23/12/2026 (applicati
+ on deadline\, read as the deadline). Registration through the organiser's 
+ page linked in the mail. No application made.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:HK Scholarship for Excellence 2027/28 - application DUE 31 Dec 18:0
+ 0
+DTSTART;TZID=Asia/Hong_Kong:20261231T180000
+DTEND;TZID=Asia/Hong_Kong:20261231T180000
+DTSTAMP:20261210T111343Z
+UID:hkses-2027-28-excellence-scholarship-apply-20261231@career-cal
+LOCATION:
+DESCRIPTION:SAO (Scholarships) <sao_sch@hkmu.edu.hk>\, "[Calling for Applic
+ ations] Hong Kong Scholarship for Excellence Scheme 2027/28"\, received 28
+  Oct 2026 10:37 HKT. Verbatim: "Application deadline: 31 December 2026 (6:
+ 00 pm)" / 「截止日期：2026年12月31日（下午6:00）」. External
+  EDB scheme for study at world-renowned universities outside Hong Kong in 
+ 2027/28\; SAO offers advice and interview guidance to HKMU applicants. Eli
+ gibility for this applicant not verified. No application made.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 2 hours
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FISU World University Games 2027 - HKMU selection application DUE 2
+ 7 Dec 23:59
+DTSTART;TZID=Asia/Hong_Kong:20261227T235900
+DTEND;TZID=Asia/Hong_Kong:20261227T235900
+DTSTAMP:20261210T111351Z
+UID:fisu-wug-2027-hkmu-selection-application-20261227@career-cal
+LOCATION:
+DESCRIPTION:SAO (Sports and Physical Education) <saosw@hkmu.edu.hk>\, "Appl
+ ication for Selection: Chungcheong 2027 FISU World University Games"\, rec
+ eived 10 Dec 2026 17:12 HKT. Verbatim: "please reply to this email with yo
+ ur completed application form (attached) by 11:59pm on 27 December 2026. L
+ ate applications will not be considered." Games 1-12 Aug 2027 in Chungcheo
+ ng\, Korea\; 17 events. Requires HKSAR passport\, age 18-28 at 31 Dec 2027
+ \, current student\, and international high-performance level\; HKG squad 
+ members preferred. Nomination form attached to the mail\; USFHK makes the 
+ final selection. No application made.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 2 hours
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:HKSTP OPC BUILD (Construction cohort) kick-off 14:30-17:30
+DTSTART;TZID=Asia/Hong_Kong:20261218T143000
+DTEND;TZID=Asia/Hong_Kong:20261218T173000
+DTSTAMP:20261210T111357Z
+UID:hkstp-opc-build-construction-kickoff-20261218@career-cal
+LOCATION:AI Service Centre\, 2/F\, 19W\, Hong Kong Science Park
+DESCRIPTION:HKSTP Talent Foundry <aiforall-enquiry@hkstp.org>\, "[Register 
+ Now] OPC BUILD 1st Cohort Kick off - Construction"\, received 10 Dec 2026 
+ 17:05 HKT. Verbatim: "Date: 18 December 2026 (Friday) Time: 14:30 - 17:30 
+ Venue: AI Service Centre\, 2/F\, 19W\, Hong Kong Science Park". Three-mont
+ h cross-disciplinary AI innovation programme with mentors from ARUP\, EMSD
+ \, ESRI\, Lands Department\, Towngas and China State Construction\; fast p
+ ass to HKSTP Ideation and seed funding up to HK00\,000. Registration requi
+ red\, link in the mail\; not registered.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 2 hours
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hkmu-career-advisory-booking-window-20261216@career-cal
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:HKMU Career Advisory Service - booking open\, slots 17/21/23/28/30 
+ Dec
+DESCRIPTION:HKMU SAO (Student Career Development) <career@hkmu.edu.hk>\, "[
+ Meet Advisor] Career Advisory Service (16- 31 December) is now open for re
+ gistrations!"\, received 10 Dec 2026 14:56 HKT. Verbatim: "Service Period:
+  17 / 21 / 23 / 28 / 30 December 2026". 30-45 minute CV or cover-letter ch
+ eck\, mock interview or career-direction session\; online via Zoom with ex
+ ternal advisors or in person with an SAO advisor. CV must first be refined
+  with HKMU ChatGPT and uploaded in the booking form\; book at least two da
+ ys ahead\; no-shows are blacklisted. Booking form linked in the mail. No b
+ ooking made.
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
