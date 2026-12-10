@@ -2674,4 +2674,235 @@ DESCRIPTION:Source: HKMU SAO Career Weekly (Student Career Development)\,
  plication deadline time not stated\; TIME TBC. No application made.
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:msc-branch-decision-gate-2027@benjamintia
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Own decision: which MSc route (robotics vs CS/EE)
+DESCRIPTION:Self-imposed checkpoint\, not an institution deadline. Decide w
+ hether the target is the two genuine robotics and embodied-AI masters (HKU
+ ST MEng Robotics and Embodied AI\, PolyU MSc Intelligent Robotics Engineer
+ ing) or a broader CS or EE master's at HKU or CUHK\, because it changes wh
+ ich rounds to aim at. Also settle before this date whether PolyU's English
+  requirement (IELTS 6.0 overall is listed on its taught-postgraduate page)
+  applies to an English-medium HKMU degree. Plan note: iCloudDrive/HKMU/Pla
+ nning/Master's application timeline - Sept 2028 entry.md. Every 2028 date 
+ here is the verified 2027-cycle date shifted one year and must be re-verif
+ ied when that programme publishes its 2028 cycle.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:msc-app-pack-gate-2027@benjamintia
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Own gate: MSc application pack finished
+DESCRIPTION:Self-imposed\, not an institution deadline. By this date: inter
+ im HKMU transcript ordered\, CV and portfolio refreshed\, statement of pur
+ pose drafted per programme\, two referees asked\, portal accounts created.
+  Reason for the date: the first institutional deadline (CUHK round 1\, 28 
+ Sep 2027) falls 19 days after final year begins on 6 Sep 2027. Plan note: 
+ iCloudDrive/HKMU/Planning/Master's application timeline - Sept 2028 entry.
+ md. Every 2028 date here is the verified 2027-cycle date shifted one year 
+ and must be re-verified when that programme publishes its 2028 cycle.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:msc-cuhk-ee-r1-2027@benjamintia
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:MSc deadline: CUHK MSc(Electronic Engineering) round 1
+DESCRIPTION:Projected for Sept 2028 entry. Verified 2027 cycle: round 1 clo
+ sed 28 Sep 2026\, then 26 Oct 2026\, 20 Nov 2026\, 18 Jan 2027. Rolling ad
+ mission\, early application strongly encouraged. Source: https://www.gs.cu
+ hk.edu.hk/admissions/application-deadline Plan note: iCloudDrive/HKMU/Plan
+ ning/Master's application timeline - Sept 2028 entry.md. Every 2028 date h
+ ere is the verified 2027-cycle date shifted one year and must be re-verifi
+ ed when that programme publishes its 2028 cycle.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:msc-cuhk-ie-r1-2027@benjamintia
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:MSc deadline: CUHK MSc(Information Engineering) round 1
+DESCRIPTION:Projected for Sept 2028 entry. Verified 2027 cycle: 30 Sep 2026
+ \, 30 Nov 2026\, 31 Mar 2027. Source: https://www.gs.cuhk.edu.hk/admission
+ s/application-deadline Plan note: iCloudDrive/HKMU/Planning/Master's appli
+ cation timeline - Sept 2028 entry.md. Every 2028 date here is the verified
+  2027-cycle date shifted one year and must be re-verified when that progra
+ mme publishes its 2028 cycle.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:msc-polyu-ire-early-2027@benjamintia
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:MSc deadline: PolyU MSc(Intelligent Robotics Engineering) early rou
+ nd
+DESCRIPTION:Projected for Sept 2028 entry. Verified 2027 cycle: early round
+  20 Oct 2026\, main round 25 Feb 2027. Curriculum names embodied AI\, robo
+ t mechanisms\, motion planning and soft robotics. MSc Electronic and Infor
+ mation Engineering (code 46011) shares the same early and main dates. Limi
+ ted quota stated\, early application encouraged. Source: https://www.polyu
+ .edu.hk/study/pg/tpg/2027/43101-ir-irt Plan note: iCloudDrive/HKMU/Plannin
+ g/Master's application timeline - Sept 2028 entry.md. Every 2028 date here
+  is the verified 2027-cycle date shifted one year and must be re-verified 
+ when that programme publishes its 2028 cycle.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:msc-hku-cs-main-2027@benjamintia
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:MSc deadline: HKU MSc(Computer Science) main round\, 12:00 noon HKT
+DESCRIPTION:Projected for Sept 2028 entry. Verified 2027 cycle: main round 
+ 1 Dec 2026 at 12:00 noon HKT\, clearing round 30 Apr 2027. AI and Decentra
+ lized Technologies stream is the relevant one. Note the clash: this falls 
+ one week before HKMU final-year examinations open on 13 Dec 2027\, so the 
+ submission has to be finished in November. Source: https://master.cds.hku.
+ hk/msccs/about/msc-in-computer-science-application-procedure-2027-28/ Plan
+  note: iCloudDrive/HKMU/Planning/Master's application timeline - Sept 2028
+  entry.md. Every 2028 date here is the verified 2027-cycle date shifted on
+ e year and must be re-verified when that programme publishes its 2028 cycl
+ e.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:msc-hkust-it-r1-2027@benjamintia
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:MSc deadline: HKUST MSc(Information Technology) round 1
+DESCRIPTION:Projected for Sept 2028 entry. Verified 2027 cycle: round 1 1 D
+ ec 2026\, round 2 1 Mar 2027. HKUST applications open 1 September of the p
+ receding year. Source: https://seng.hkust.edu.hk/academics/taught-postgrad
+ uate/msc-it Plan note: iCloudDrive/HKMU/Planning/Master's application time
+ line - Sept 2028 entry.md. Every 2028 date here is the verified 2027-cycle
+  date shifted one year and must be re-verified when that programme publish
+ es its 2028 cycle.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:msc-hkust-reai-r1-2027@benjamintia
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:MSc deadline: HKUST MEng(Robotics and Embodied AI) round 1
+DESCRIPTION:Projected for Sept 2028 entry. Verified 2027 cycle: round 1 31 
+ Dec 2026\, round 2 1 Apr 2027. Two years full-time: 24 credits coursework 
+ plus a compulsory 6-credit year-long industry internship. Programme fee HK
+ $560\,000 for the 2027/28 intake\, of which year 1 is HK$360\,000. Direct 
+ match for embodied AI. Source: https://seng.hkust.edu.hk/academics/taught-
+ postgraduate/meng-reai Plan note: iCloudDrive/HKMU/Planning/Master's appli
+ cation timeline - Sept 2028 entry.md. Every 2028 date here is the verified
+  2027-cycle date shifted one year and must be re-verified when that progra
+ mme publishes its 2028 cycle.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:msc-hku-eee-main-2028@benjamintia
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20280104
+DTEND;VALUE=DATE:20280105
+SUMMARY:MSc deadline: HKU MSc(Eng)(Electrical and Electronic Engineering) m
+ ain round\, noon
+DESCRIPTION:Projected for Sept 2028 entry. Verified 2027 cycle: main round 
+ 4 Jan 2027 at 12:00 noon HKT\, clearing 9 Apr 2027. Streams: general\, com
+ munications engineering\, power engineering. Fees on the 2027-28 page: loc
+ al HK$250\,000\, non-local HK$395\,000. Source: https://mscadmissions.engg
+ .hku.hk/master-of-science-in-engineering-in-electrical-electronic-engineer
+ ing/ Plan note: iCloudDrive/HKMU/Planning/Master's application timeline - 
+ Sept 2028 entry.md. Every 2028 date here is the verified 2027-cycle date s
+ hifted one year and must be re-verified when that programme publishes its 
+ 2028 cycle.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:msc-cuhk-ee-r4-2028@benjamintia
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20280118
+DTEND;VALUE=DATE:20280119
+SUMMARY:MSc deadline: CUHK MSc(Electronic Engineering) round 4\, last round
+DESCRIPTION:Projected for Sept 2028 entry. Verified 2027 cycle: 4th round 1
+ 8 Jan 2027\, the final round for this programme. Backstop only\; the money
+  and the quota are decided earlier. Plan note: iCloudDrive/HKMU/Planning/M
+ aster's application timeline - Sept 2028 entry.md. Every 2028 date here is
+  the verified 2027-cycle date shifted one year and must be re-verified whe
+ n that programme publishes its 2028 cycle.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:msc-cuhk-cs-2028@benjamintia
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20280131
+DTEND;VALUE=DATE:20280201
+SUMMARY:MSc deadline: CUHK MSc(Computer Science)
+DESCRIPTION:Projected for Sept 2028 entry. Verified 2027 cycle: single dead
+ line 31 Jan 2027. Source: https://www.gs.cuhk.edu.hk/admissions/applicatio
+ n-deadline Plan note: iCloudDrive/HKMU/Planning/Master's application timel
+ ine - Sept 2028 entry.md. Every 2028 date here is the verified 2027-cycle 
+ date shifted one year and must be re-verified when that programme publishe
+ s its 2028 cycle.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:msc-polyu-ire-main-2028@benjamintia
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20280225
+DTEND;VALUE=DATE:20280226
+SUMMARY:MSc deadline: PolyU MSc(Intelligent Robotics Engineering) main roun
+ d
+DESCRIPTION:Projected for Sept 2028 entry. Verified 2027 cycle: main round 
+ 25 Feb 2027\, the last PolyU round. Plan note: iCloudDrive/HKMU/Planning/M
+ aster's application timeline - Sept 2028 entry.md. Every 2028 date here is
+  the verified 2027-cycle date shifted one year and must be re-verified whe
+ n that programme publishes its 2028 cycle.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:msc-hkust-it-r2-2028@benjamintia
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20280301
+DTEND;VALUE=DATE:20280302
+SUMMARY:MSc deadline: HKUST MSc(Information Technology) round 2
+DESCRIPTION:Projected for Sept 2028 entry. Verified 2027 cycle: round 2 1 M
+ ar 2027\, the last round for this programme. Backstop only. Plan note: iCl
+ oudDrive/HKMU/Planning/Master's application timeline - Sept 2028 entry.md.
+  Every 2028 date here is the verified 2027-cycle date shifted one year and
+  must be re-verified when that programme publishes its 2028 cycle.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:msc-hkust-reai-r2-2028@benjamintia
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20280401
+DTEND;VALUE=DATE:20280402
+SUMMARY:MSc deadline: HKUST MEng(Robotics and Embodied AI) round 2
+DESCRIPTION:Projected for Sept 2028 entry. Verified 2027 cycle: round 2 1 A
+ pr 2027\, the last round for this programme. Backstop only. Plan note: iCl
+ oudDrive/HKMU/Planning/Master's application timeline - Sept 2028 entry.md.
+  Every 2028 date here is the verified 2027-cycle date shifted one year and
+  must be re-verified when that programme publishes its 2028 cycle.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:msc-hku-cs-clearing-2028@benjamintia
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20280430
+DTEND;VALUE=DATE:20280501
+SUMMARY:MSc deadline: HKU MSc(Computer Science) clearing round\, noon
+DESCRIPTION:Projected for Sept 2028 entry. Verified 2027 cycle: clearing ro
+ und 30 Apr 2027 at 12:00 noon HKT. Backstop only\, exhausted quota is the 
+ normal reason a clearing round exists. Plan note: iCloudDrive/HKMU/Plannin
+ g/Master's application timeline - Sept 2028 entry.md. Every 2028 date here
+  is the verified 2027-cycle date shifted one year and must be re-verified 
+ when that programme publishes its 2028 cycle.
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
