@@ -3003,4 +3003,65 @@ DESCRIPTION:Kitty said on 4 Dec that the team is planning to apply for a
    basis. She leads the application; the team input is the shopping list.
    Source: Techathon+ Hardware WhatsApp export\, 4 Dec 2026.
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:HKSEC Project Director meeting (Zoom) 14:30-15:30 - end time is an 
+ allowance
+DTSTART;TZID=Asia/Hong_Kong:20270112T143000
+DTEND;TZID=Asia/Hong_Kong:20270112T153000
+DTSTAMP:20261211T110847Z
+UID:hksec-2026-27-project-director-meeting-20270112@hkmu
+LOCATION:Zoom
+DESCRIPTION:HKSEC (via Calendly) <notifications@calendly.com>\, subject "Co
+ nfirmed: Kitty Lau has added you to Meeting with HKSEC Project Director on
+  Tuesday\, January 12\, 2027"\, received 10 Dec 2026 23:45 HKT. Verbatim: 
+ "Date: Tuesday\, January 12\, 2027 / Time: 14:30 (Hong Kong Time)" and "Pl
+ ease note that NO cancellations or changes to the event are allowed. You s
+ hould attend the meeting on time and prepare the materials mentioned." The
+  source prints a start time but no end time\, so 15:30 is this entry's all
+ owance\, not the organiser's. Zoom link and meeting ID are in the mail (no
+ t published here). Other attendees notified: two teammates\, one HKMU acco
+ unt plus two external accounts. This is the HKSEC 2026-27 Project Director
+  meeting\, arranged through Kitty Lau.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 2 hours
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mindful Voyage Taiwan Study Tour 2027 - nomination registration DUE
+  Thu 17 Dec 23:59
+DTSTART;TZID=Asia/Hong_Kong:20261217T235900
+DTEND;TZID=Asia/Hong_Kong:20261217T235900
+DTSTAMP:20261211T110854Z
+UID:mindful-voyage-taiwan-study-tour-2027-registration-20261217@hkmu
+LOCATION:
+DESCRIPTION:SAO Student Community Engagement <saoce@hkmu.edu.hk>\, subject 
+ "[Invitation for Applications] Mindful Voyage: Life Education Taiwan Study
+  Tour 2027 (26/3 to 29/3)"\, received 11 Dec 2026 14:12 HKT. Verbatim: "Re
+ gistration Deadline: 17 December 2026 (Thursday)\, 11:59 p.m." and "Result
+  Announcement: 23 December 2026 (Wednesday)". This stage is for University
+  nomination only\, 10 HKMU places\; "A University nomination does not guar
+ antee admission to the programme." The tour itself runs 26-29 Mar 2027 at 
+ Fo Guang Shan\, Kaohsiung\, Taiwan (4 days 3 nights)\; return flights\, ac
+ commodation and meals are fully covered by the Fuhui Charitable Foundation
+ . Eligibility: current HKMU student with valid student identification\, wi
+ llingness to join pre- and post-trip activities and to share afterwards. A
+ pplying is his.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 2 hours
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
 END:VCALENDAR
