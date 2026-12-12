@@ -3064,4 +3064,18 @@ DESCRIPTION:Tomorrow
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:plk-inno-makethon-2027-apply-20261230@career-cal
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Inno Makethon 2.0 application - DUE Wed 30 Dec (TIME TBC)
+DESCRIPTION:HKMU SAO Career Weekly 12 Dec 2026 09:00 HKT lists application 
+ deadline 30/12/2026. HKBU announcement confirms 2026年12月30日 and orga
+ niser form says places first come first served and teams of 2-5. Unconfirm
+ ed participation. Event 8-10 Jan clashes with InnoX camp if selected. No d
+ eadline time stated. Source: https://sa.hkbu.edu.hk/en/lqc/news-announceme
+ nt/Po-Leung-Kuk-INNO-MAKETHON-2.html
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
