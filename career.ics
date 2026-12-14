@@ -2495,9 +2495,13 @@ UID:hksec-2026-27-semifinal-confirm@benjamintia
 DTSTAMP:20261208T132735Z
 DTSTART;TZID=Asia/Hong_Kong:20261215T170000
 SUMMARY:HKSEC: Confirmation and venture profile DUE 17:00
-DESCRIPTION:Team deadline. Final guidelines also list the domain applicatio
- n\; announcement says details will follow. Source: 8 Dec 2026 organiser an
- nouncement or attached final guidelines.
+DESCRIPTION:Team submission deadline 15 Dec 2026 17:00 HKT. HKSEC email [Re
+ minder] Submission of HKSEC Other Documents\, received 14 Dec 2026 10:53 H
+ KT: submit team confirmation form\; each member eligibility proofs\; ventu
+ re profile\, logo and two high-resolution photos or graphics\; and .hk Dom
+ ain Application Form. Send to info@hksec.hk. Team lead is handling the pac
+ kage. Individual eligibility and roster are unconfirmed\; organiser ruling
+  needed before transmitting identity evidence.
 END:VEVENT
 BEGIN:VEVENT
 UID:hksec-2026-27-semifinal-register-workshop-mixer@benjamintia
