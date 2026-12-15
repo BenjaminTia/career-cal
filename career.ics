@@ -2843,21 +2843,6 @@ DESCRIPTION:Projected for Sept 2028 entry. Verified 2027-28 intake: clearin
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:hsbc-hk-scholarship-2027-apply-20261216@career-cal
-DTSTAMP:20261210T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:HSBC Hong Kong Scholarship 2026/27 - application DUE Wed 16 Dec (TI
- ME TBC)
-DESCRIPTION:SAO (Scholarships) <sao_sch@hkmu.edu.hk>\, subject "(Deadline 1
- 6 Dec) HSBC Hong Kong Scholarship 2026/27"\, received 9 Dec 2026 10:38 HKT
-  (reminder of the 20 Nov call for applications). Verbatim: "Application De
- adline 16 December 2026 (Wednesday)". Six awards of HK0\,000 for students 
- in any year of study\; HKMU may nominate up to 12. Date only\, no clock ti
- me printed (TIME TBC). No application made.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:shantou-chaoshan-programme-reg-20261221@career-cal
 DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20261221
