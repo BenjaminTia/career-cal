@@ -2494,14 +2494,18 @@ BEGIN:VEVENT
 UID:hksec-2026-27-semifinal-confirm@benjamintia
 DTSTAMP:20261208T132735Z
 DTSTART;TZID=Asia/Hong_Kong:20261215T170000
-SUMMARY:HKSEC: Confirmation and venture profile DUE 17:00
-DESCRIPTION:Team submission deadline 15 Dec 2026 17:00 HKT. HKSEC email [Re
- minder] Submission of HKSEC Other Documents\, received 14 Dec 2026 10:53 H
- KT: submit team confirmation form\; each member eligibility proofs\; ventu
- re profile\, logo and two high-resolution photos or graphics\; and .hk Dom
- ain Application Form. Send to info@hksec.hk. Team lead is handling the pac
- kage. Individual eligibility and roster are unconfirmed\; organiser ruling
-  needed before transmitting identity evidence.
+SUMMARY:HKSEC: Confirmation form submitted (team-lead report); package stat
+ us TBC
+DESCRIPTION:Final semi-final guidelines, p. 5: .hk domain application deadl
+ ine 15 December 2026 at 17:00 HKT. Package required team confirmation form
+ , member eligibility proofs, venture profile, logo, two high-resolution ph
+ otos or graphics, and .hk Domain Application Form. Team lead reports the c
+ onfirmation form was submitted and the domain application was sent. These
+  are team-lead reports only: no receipt or organiser acceptance was verifi
+ ed, and an application being sent does not mean the domain is registered.
+  The team lead is handling the package; individual eligibility and roster
+  remain unconfirmed. Source: official guidelines p. 5 and user-supplied te
+ am messages.
 END:VEVENT
 BEGIN:VEVENT
 UID:hksec-2026-27-semifinal-register-workshop-mixer@benjamintia
@@ -2573,9 +2577,13 @@ DTSTAMP:20261208T132735Z
 DTSTART;TZID=Asia/Hong_Kong:20270123T093000
 DTEND;TZID=Asia/Hong_Kong:20270123T131500
 SUMMARY:HKSEC: Presentation rehearsal 09:30–13:15
-DESCRIPTION:Organiser schedule. Compulsory for confirmed semi-final roster 
- members. Source: 8 Dec 2026 organiser announcement or attached final guide
- lines.
+DESCRIPTION:Organiser schedule: 23 January 2027, 09:30-13:15 HKT, Zoom. Tea
+ m message says all members must attend Presentation Rehearsal and Presenta
+ tions, warning: "Any absentee from each team may constitute disqualificati
+ on or 50% of marks will be deducted in the “People” part unless having
+  prior written approval or due to medical reason". Applies subject to the
+  stated prior-written-approval or medical-reason exception. Source: organi
+ ser schedule already recorded in feed and user-supplied team message.
 LOCATION:Zoom
 END:VEVENT
 BEGIN:VEVENT
@@ -2583,16 +2591,25 @@ UID:hksec-2026-27-semifinal-website@benjamintia
 DTSTAMP:20261208T132735Z
 DTSTART;TZID=Asia/Hong_Kong:20270201T170000
 SUMMARY:HKSEC: Team website DUE 17:00
-DESCRIPTION:Final semi-final guidelines p. 2 give this website deadline. So
- urce: 8 Dec 2026 organiser announcement or attached final guidelines.
+DESCRIPTION:Official semi-final guidelines, p. 33: team website deadline is
+  1 February 2027 (Monday) 17:00 HKT. Team messages also refer to AI-team s
+ etup for this date and assign it to a tagged teammate; identity is unverif
+ ied and not assumed to be Benjamin. Team lead reports the .hk domain appli
+ cation was sent; submission receipt and organiser acceptance are unverifie
+ d, and this does not establish that a domain is registered. No website com
+ pletion is claimed.
 END:VEVENT
 BEGIN:VEVENT
 UID:hksec-2026-27-semifinal-rev-docs@benjamintia
 DTSTAMP:20261208T132735Z
 DTSTART;TZID=Asia/Hong_Kong:20270224T170000
-SUMMARY:HKSEC: Improved semi-final documents DUE 17:00
-DESCRIPTION:Team submission cutoff. Source: 8 Dec 2026 organiser announceme
- nt or attached final guidelines.
+SUMMARY:HKSEC: Team submission DUE 17:00 (deliverable unspecified)
+DESCRIPTION:Existing calendar date and 17:00 HKT cutoff retained for 24 Feb
+ ruary 2027. The supplied team message verifies only that a submission is a
+ ssigned to a tagged person; the person identity and the exact deliverable/
+ purpose are not verified here. No ownership is attributed to Benjamin, and
+  no completion or submission is claimed. Source: user-supplied team messag
+ e; existing calendar marker.
 END:VEVENT
 BEGIN:VEVENT
 UID:hksec-2026-27-semifinal-presentation@benjamintia
@@ -2600,9 +2617,13 @@ DTSTAMP:20261208T132735Z
 DTSTART;TZID=Asia/Hong_Kong:20270227T093000
 DTEND;TZID=Asia/Hong_Kong:20270227T131500
 SUMMARY:HKSEC: Semi-final presentation 09:30–13:15
-DESCRIPTION:Organiser schedule. Compulsory for confirmed semi-final roster 
- members. Source: 8 Dec 2026 organiser announcement or attached final guide
- lines.
+DESCRIPTION:Organiser schedule: 27 February 2027, 09:30-13:15 HKT, Zoom. Te
+ am message says all members must attend Presentation Rehearsal and Present
+ ations, warning: "Any absentee from each team may constitute disqualificat
+ ion or 50% of marks will be deducted in the “People” part unless havin
+ g prior written approval or due to medical reason". Applies subject to the
+  stated prior-written-approval or medical-reason exception. Source: organi
+ ser schedule already recorded in feed and user-supplied team message.
 LOCATION:Zoom
 END:VEVENT
 BEGIN:VEVENT
@@ -3080,6 +3101,19 @@ DESCRIPTION:HKMU SAO Career Weekly 12 Dec 2026 09:00 HKT lists application
  ed participation. Event 8-10 Jan clashes with InnoX camp if selected. No d
  eadline time stated. Source: https://sa.hkbu.edu.hk/en/lqc/news-announceme
  nt/Po-Leung-Kuk-INNO-MAKETHON-2.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hksec-2026-27-semifinal-video-ready-20270104@benjamintia
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:HKSEC: Team video ready (TIME TBC)
+DESCRIPTION:Team milestone reported in user-supplied team messages: video r
+ eady by 4 January 2027; no cutoff time stated, so TIME TBC. Assigned to a
+  tagged teammate in the source; identity unverified, not assumed to be Ben
+ jamin. This records the reported target only; completion or submission is
+  not confirmed.
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
