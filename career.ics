@@ -3101,4 +3101,17 @@ DESCRIPTION:Team milestone reported in user-supplied team messages: video r
   not confirmed.
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:pursuit-of-x-impact-application-20270215@career-cal
+CATEGORIES:INTERNSHIP
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Pursuit of X Impact Cohort - application DUE Mon 15 Feb (TIME TBC)
+DESCRIPTION:Organiser application form: Ignite Cohort and Impact Cohort reg
+ istration closes 15 February 2027. Time not stated. Programme optional\; n
+ o application submitted. https://pursuit-of-x.notion.site/4b10bfba81514917
+ aa8cb3a836736efa
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
