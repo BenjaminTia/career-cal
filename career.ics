@@ -3127,4 +3127,39 @@ DESCRIPTION:Organiser application form: Please submit it on or before 11 Ja
  overviews/ja-retail-reimagined-challenge/
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:cyberport-career-fair-2027-20270115@career-cal
+CATEGORIES:Career Fair
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270117
+SUMMARY:Cyberport Career Fair 2027 - 15-16 Jan\, Cyberport 5 (60+ tech empl
+ oyers)
+LOCATION:Multi-Function Hall\, Cyberport 5\, Pok Fu Lam
+DESCRIPTION:Career fair with 60+ recruitment booths and 2\,000+ tech job op
+ portunities\, on-site interviews\, career talks\, AI workshops and 170+ on
+ e-to-one CV consultation slots. SAO Career Weekly\, 26 Dec 2026 digest lis
+ ts Cyberport Career Fair 2027 with the dates 15/01/2027 and 16/01/2027\; o
+ rganiser page checked 26 Dec 2026 confirms Fri 15 - Sat 16 Jan 2027\, Mult
+ i-Function Hall\, Cyberport 5\, Pok Fu Lam\, Day 1 10:00-17:00 and Day 2 1
+ 2:00-17:00. Attendance optional\; no registration made. https://ccf.cyberp
+ ort.hk/en/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hktdc-education-careers-expo-2027-20270121@career-cal
+CATEGORIES:Career Fair
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270125
+SUMMARY:HKTDC Education & Careers Expo 2027 - 21-24 Jan\, HKCEC
+LOCATION:Hong Kong Convention and Exhibition Centre
+DESCRIPTION:Public education and careers expo at the Hong Kong Convention a
+ nd Exhibition Centre\, Thu 21 - Sun 24 Jan 2027. SAO Career Weekly\, 26 De
+ c 2026 digest lists it with the dates 21/01/2027 and 24/01/2027\; HKTDC Fa
+ ir at a Glance checked 26 Dec 2026 confirms 21-24 Jan 2027. Attendance opt
+ ional\; no registration made. https://www.hktdc.com/event/hkeducationexpo/
+ en/fair-at-a-glance
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
