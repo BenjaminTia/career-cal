@@ -346,34 +346,6 @@ DESCRIPTION:Portal submission due 11 Jan 23:59. Confirm the team leader is
 CATEGORIES:Techathon
 END:VEVENT
 BEGIN:VEVENT
-UID:594f3455b6d5587fc51fb0f5c199e3c9@hkmu
-DTSTAMP:20260925T183000Z
-DTSTART;TZID=Asia/Hong_Kong:20270131T235900
-DTEND;TZID=Asia/Hong_Kong:20270131T235900
-SUMMARY:Huawei ICT - national final window closes (Nov 2026 - Jan 2027)
-DESCRIPTION:Window runs Nov 2026 to Jan 2027\; this marks its close. Compet
- ition stage dates are set by Huawei and may shift\; check the portal. Regi
- stration already done (25 Sep 2026).
-END:VEVENT
-BEGIN:VEVENT
-UID:61a155ec918dd79f206333709cd5ca82@hkmu
-DTSTAMP:20260925T183000Z
-DTSTART;TZID=Asia/Hong_Kong:20270331T235900
-DTEND;TZID=Asia/Hong_Kong:20270331T235900
-SUMMARY:Huawei ICT - APAC regional final window closes (Mar 2027)
-DESCRIPTION:Regional final stage runs March 2027\; this marks its close. Da
- tes set by Huawei\; verify on the portal nearer the time.
-END:VEVENT
-BEGIN:VEVENT
-UID:3857d19aa33cf8465e2dffc58aa017d9@hkmu
-DTSTAMP:20260925T183000Z
-DTSTART;TZID=Asia/Hong_Kong:20270531T235900
-DTEND;TZID=Asia/Hong_Kong:20270531T235900
-SUMMARY:Huawei ICT - global final (May 2027, Shenzhen)
-DESCRIPTION:Global final May 2027 in Shenzhen\; this single marker replaces
-  the month-long banner. Verify dates on the Huawei portal.
-END:VEVENT
-BEGIN:VEVENT
 UID:7c1cd7b36ac28242e02e5b19d9e30e81@hkmu
 DTSTAMP:20260925T190000Z
 DTSTART;VALUE=DATE:20261010
@@ -414,17 +386,6 @@ DTEND;VALUE=DATE:20260307
 SUMMARY:CHECK: Huawei ICT - regional prep: team + mock lab
 DESCRIPTION:If advancing: roles assigned (infra\, AI\, data) and one full m
  ock lab day scheduled against the 8-hour format.
-CATEGORIES:Huawei
-END:VEVENT
-BEGIN:VEVENT
-UID:67e9118e20a7f11c33985b0f17e97934@hkmu
-DTSTAMP:20260925T190500Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-SUMMARY:CHECK: Huawei ICT - ModelArts end-to-end done once?
-DESCRIPTION:Train and deploy one small model on ModelArts. This is the AI h
- alf of the Cloud track and the part teams usually neglect before regionals
- .
 CATEGORIES:Huawei
 END:VEVENT
 BEGIN:VEVENT
