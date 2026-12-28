@@ -3329,4 +3329,323 @@ DESCRIPTION:Tomorrow
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
+
+BEGIN:VEVENT
+UID:mail-japan-cultural-20261231@hkmu
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:DUE: Japanese Cultural Immersion Programme application (31 Dec\; ti
+ me TBC)
+DESCRIPTION:School of Education and Languages email\, 22 Dec 2026: applicat
+ ions for the 1–14 Jun 2027 Toyo University tour close 31 Dec 2026\; no c
+ utoff time stated. Full-time HKMU undergraduate eligibility\; estimated fe
+ e HK$22\,000. Registration/application not made. https://hkmu.qualtrics.co
+ m/jfe/form/SV_6ERZRXkyFlYUwaG
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mail-yes-q4-training-20261231@hkmu
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:DUE: Y.E.S. Training Oct–Dec 2026 application window closes (time
+  TBC)
+DESCRIPTION:HKMU SAO Career Weekly\, 26 Dec 2026: Labour Department Y.E.S. 
+ October–December training table lists 31 Dec 2026 in the application-dea
+ dline column\; no cutoff time stated. This is an opportunity/deadline mark
+ er\, not a booked session. https://www.e-start.gov.hk/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mail-chamber-classes-apply-20270103@hkmu
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:DUE: HKMU Chamber Orchestra instrument classes application (time TB
+ C)
+DESCRIPTION:SAO Campus Life & Support email\, 21 Dec 2026: apply by 3 Jan 2
+ 027 for Spring Term instrument classes\; exact class times to be arranged.
+  Eligibility requires an existing music qualification\; attendance thresho
+ ld applies to subsidies. No registration made. https://hkmu.qualtrics.com/
+ jfe/form/SV_9KnWV2rVV9BSwwS
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mail-redcross-training-apply-20270104@hkmu
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270104
+SUMMARY:DUE: Red Cross Disaster Preparedness training registration 23:59
+DESCRIPTION:SAO Student Community Engagement email\, 22 Dec 2026: registrat
+ ion closes 4 Jan 2027 at 23:59. The online training is available 15 Jan–
+ 12 Feb\; the separate face-to-face workshop requires prior online completi
+ on and registration. No registration made. https://hkmu.qualtrics.com/jfe/
+ form/SV_5gr9r7jOPjgX0Ka
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mail-redcross-online-window-20270115@hkmu
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270213
+SUMMARY:Red Cross Disaster Preparedness online training window (15 Jan–12
+  Feb)
+DESCRIPTION:SAO Student Community Engagement email\, 22 Dec 2026: complete 
+ the 2-hour online training between 15 Jan and 12 Feb 2027\; languages incl
+ ude English. This all-day span marks the available period\, not a schedule
+ d training time. Registration not made. https://hkmu.qualtrics.com/jfe/for
+ m/SV_5gr9r7jOPjgX0Ka
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mail-guizhou-apply-20270106@hkmu
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270106
+SUMMARY:DUE: Guizhou youth exchange tour application 17:30
+DESCRIPTION:Mainland and International Affairs Office email\, 14 Dec 2026: 
+ application deadline 6 Jan 2027 at 17:30\; full-time HKMU students with Ho
+ ng Kong ID\; 30 places\, HK$1\,200 transport cost. No application made. ht
+ tps://hkmu.qualtrics.com/jfe/form/SV_40cJwBEM7Xoi1uu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mail-hkfyg-volunteer-apply-20270109@hkmu
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:DUE: HKFYG English Public Speaking Contest volunteer form (time TBC
+ )
+DESCRIPTION:HKMU SAO Career Weekly\, 19 Dec 2026 and 26 Dec 2026: volunteer
+  application deadline 9 Jan 2027\; no cutoff time stated. The form says vo
+ lunteers must be or agree to become HKFYG members and volunteers\; event s
+ hifts are unconfirmed. No registration made. https://form.jotform.com/2630
+ 58368920059
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mail-guizhou-tour-20270305@hkmu
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270309
+SUMMARY:Guizhou youth exchange tour (5–8 Mar 2027\; logistics TBC)
+DESCRIPTION:MIA email and live registration form: programme dates are 5–8
+  Mar 2027 in Guizhou. Times\, itinerary and travel arrangements are not sp
+ ecified here. Attendance unconfirmed\; no application made. https://hkmu.q
+ ualtrics.com/jfe/form/SV_40cJwBEM7Xoi1uu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mail-ydc-briefing-apply-20270113@hkmu
+DTSTAMP:20261229T000000Z
+DTSTART;TZID=Asia/Hong_Kong:20270113T170000
+DTEND;TZID=Asia/Hong_Kong:20270113T170000
+SUMMARY:DUE: YDC Dare To Change 16 Jan briefing registration 17:00
+DESCRIPTION:YDC official introduction-session page (opened 29 Dec 2026): se
+ cond briefing is 16 Jan 2027\, 10:30–11:00 HKT\; registration deadline 1
+ 3 Jan 2027 at 17:00. No registration made. https://daretochange.ydc.org.hk
+ /enrollment/enrollment.aspx?lang=tc&type=senior
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mail-reunion-feast-apply-20270113@hkmu
+DTSTAMP:20261229T000000Z
+DTSTART;TZID=Asia/Hong_Kong:20270113T235900
+DTEND;TZID=Asia/Hong_Kong:20270113T235900
+SUMMARY:DUE: HKMU Reunion Feast registration 23:59
+DESCRIPTION:SAO Diversity\, Inclusion & Non-local Student Support email\, 2
+ 2 Dec 2026: register by 13 Jan 2027 at 23:59 for the 28 Jan feast. Limited
+  places\; HK$40 payable only if confirmed. No registration made. https://h
+ kmu.qualtrics.com/jfe/form/SV_0TB78ScvShDIgD4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mail-ydc-briefing-session-20270116@hkmu
+DTSTAMP:20261229T000000Z
+DTSTART;TZID=Asia/Hong_Kong:20270116T103000
+DTEND;TZID=Asia/Hong_Kong:20270116T110000
+SUMMARY:YDC Dare To Change online introduction session 10:30–11:00
+DESCRIPTION:YDC official session page\, checked 29 Dec 2026: second Dare To
+  Change tertiary-division introduction session is 16 Jan 2027\, 10:30–11
+ :00 HKT\, Zoom\, Cantonese. Registration is separate and closes 13 Jan at 
+ 17:00. Attendance unconfirmed. https://daretochange.ydc.org.hk/enrollment/
+ enrollment.aspx?lang=tc&type=senior
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mail-reunion-feast-event-20270128@hkmu
+DTSTAMP:20261229T000000Z
+DTSTART;TZID=Asia/Hong_Kong:20270128T173000
+DTEND;TZID=Asia/Hong_Kong:20270128T210000
+SUMMARY:HKMU Reunion Feast 17:30–21:00
+DESCRIPTION:SAO email\, 22 Dec 2026: 28 Jan 2027\, 17:30–21:00\, Multi-pu
+ rpose Hall\, 10/F Kwok Tak Seng Building (Block C)\, Main Campus. Full-tim
+ e undergraduate students\; HK$40 payable on confirmation\; selection is no
+ t guaranteed. Attendance unconfirmed\; no registration made. https://hkmu.
+ qualtrics.com/jfe/form/SV_0TB78ScvShDIgD4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mail-xinjiang-tour-apply-20270124@hkmu
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:DUE: Xinjiang Silk Road cultural exploration tour application (time
+  TBC)
+DESCRIPTION:HKMU SAO Career Weekly\, 19 Dec and 26 Dec 2026: application de
+ adline 24 Jan 2027\; the table lists 25 Mar 2027 as the event start\, with
+  no cutoff hour or end date. No application made. https://www.hkmu.edu.hk/
+ sao/other-opportunities/青年民建聯「新疆絲綢之路文化探索
+ 之旅2027」/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mail-xinjiang-tour-start-20270325@hkmu
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270402
+SUMMARY:Xinjiang Silk Road cultural exploration tour 25 Mar–1 Apr (8 days
+ )
+DESCRIPTION:HKMU SAO official opportunity page, checked 29 Dec 2026: tour d
+ ates 25 Mar–1 Apr 2027 (8 days), Xinjiang (Urumqi and Turpan). Applicati
+ on deadline 24 Jan 2027. Listed fee HK$5,500, including accommodation, ins
+ urance, transport and meals; eligible grassroots youth may pay HK$1,000 un
+ der stated subsidy terms. Attendance and selection unconfirmed; no applica
+ tion made. https://www.hkmu.edu.hk/sao/other-opportunities/青年民建聯
+ 「新疆絲綢之路文化探索之旅2027」/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mail-climate-summit-apply-20270131@hkmu
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:DUE: Global Youth Climate Summit 2027 application (time TBC)
+DESCRIPTION:HKMU SAO Career Weekly\, 19 Dec and 26 Dec 2026: application de
+ adline 31 Jan 2027\; listed summit start 10 Mar 2027. No cutoff hour state
+ d. No application made. https://gylc.org/summit2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mail-climate-summit-start-20270310@hkmu
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270314
+SUMMARY:Global Youth Climate Summit 2027 (10–13 Mar; online or in person)
+DESCRIPTION:Official summit page checked 29 Dec 2026: 10–13 Mar 2027, fou
+ r-day hybrid event; in-person at HKUST, with online option. Application de
+ adline 31 Jan 2027. Attendance unconfirmed; no application made. https://g
+ ylc.org/summit2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mail-redcross-workshop-20270302@hkmu
+DTSTAMP:20261229T000000Z
+DTSTART;TZID=Asia/Hong_Kong:20270302T190000
+DTEND;TZID=Asia/Hong_Kong:20270302T210000
+SUMMARY:Red Cross Disaster Preparedness in-person workshop 19:00–21:00
+DESCRIPTION:SAO Student Community Engagement email\, 22 Dec 2026: workshop 
+ date 2 Mar 2027\, 19:00–21:00\, Cantonese\; venue TBA\, 30 places. Regis
+ tration requires completion of online training and is not confirmed. https
+ ://hkmu.qualtrics.com/jfe/form/SV_5gr9r7jOPjgX0Ka
+TRANSP:TRANSPARENT
+END:VEVENT
+
+BEGIN:VEVENT
+UID:mail-hkfyg-volunteer-date-20270123@hkmu
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:HKFYG English Public Speaking Contest volunteer round — 23 Jan
+DESCRIPTION:HKFYG volunteer form\, opened 29 Dec 2026: District Preliminary
+  Round on 23 Jan 2027 at HKFYG Building\, North Point\; AM 09:00–13:00 o
+ r PM 14:00–18:00. Volunteers must be or agree to become HKFYG members an
+ d volunteers. No shift selected\; participation unconfirmed.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mail-hkfyg-volunteer-date-20270124@hkmu
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:HKFYG English Public Speaking Contest volunteer round — 24 Jan
+DESCRIPTION:HKFYG volunteer form\, opened 29 Dec 2026: District Preliminary
+  Round on 24 Jan 2027 at HKFYG Continuous Learning Centre\, Causeway Bay\;
+  AM 09:00–13:00 or PM 14:00–18:00. Volunteers must be or agree to beco
+ me HKFYG members and volunteers. No shift selected\; participation unconfi
+ rmed.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mail-hkfyg-volunteer-date-20270130@hkmu
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:HKFYG English Public Speaking Contest volunteer round — 30 Jan
+DESCRIPTION:HKFYG volunteer form\, opened 29 Dec 2026: District Preliminary
+  Round on 30 Jan 2027 at HKFYG Leadership Institute\, Fanling\; AM 09:00
+ –13:00 or PM 14:00–18:00. Volunteers must be or agree to become HKFYG 
+ members and volunteers. No shift selected\; participation unconfirmed.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mail-hkfyg-volunteer-date-20270220@hkmu
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:HKFYG Best Progress Award Challenge — Goal Setting Day (20 Feb)
+DESCRIPTION:HKFYG volunteer form\, opened 29 Dec 2026: Goal Setting Day on 
+ 20 Feb 2027 at HKFYG Leadership Institute\, Fanling\, 09:00–18:00. Volun
+ teer participation unconfirmed\; no shift selected.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mail-hkfyg-volunteer-date-20270307@hkmu
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:HKFYG English Public Speaking Contest volunteer round — 7 Mar
+DESCRIPTION:HKFYG volunteer form\, opened 29 Dec 2026: District Semi-Finals
+  on 7 Mar 2027 at HKFYG Continuous Learning Centre\, Causeway Bay\; AM 09:
+ 00–13:00 or PM 14:00–18:00. No shift selected\; participation unconfir
+ med.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mail-hkfyg-volunteer-date-20270320@hkmu
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:HKFYG English Public Speaking Contest volunteer round — 20 Mar
+DESCRIPTION:HKFYG volunteer form\, opened 29 Dec 2026: District Finals on 2
+ 0 Mar 2027 at HKFYG Leadership Institute\, Fanling\; AM 09:00–13:00 or P
+ M 14:00–18:00. No shift selected\; participation unconfirmed.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mail-hkfyg-volunteer-date-20270416@hkmu
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270418
+SUMMARY:HKFYG Best Progress Award Challenge — Progress Challenge Camp (16
+ –17 Apr)
+DESCRIPTION:HKFYG volunteer form\, opened 29 Dec 2026: camp runs after scho
+ ol 16 Apr through 17 Apr 2027 at HKFYG Leadership Institute\, Fanling\; fo
+ rm mentions free overnight accommodation and transport to Grand Finals. Vo
+ lunteer participation unconfirmed\; no shift selected.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mail-hkfyg-volunteer-date-20270417@hkmu
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:HKFYG English Public Speaking Contest Grand Finals & Award Ceremony
+  — 17 Apr
+DESCRIPTION:HKFYG volunteer form\, opened 29 Dec 2026: Grand Finals and Awa
+ rd Ceremony on 17 Apr 2027\; venue TBC. Volunteer participation unconfirme
+ d\; no shift selected.
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
