@@ -2478,15 +2478,16 @@ DESCRIPTION:Internal team target set by Kitty on 8 Dec at 20:20: check Au
   ff time given. Source: Techathon+ Hardware WhatsApp export.
 END:VEVENT
 BEGIN:VEVENT
-UID:techathon-hardware-review-20261229@benjamintia
+SUMMARY:Techathon+ hardware review - around 18:00
+DTSTART;TZID=Asia/Hong_Kong:20261230T180000
 DTSTAMP:20261208T131636Z
-DTSTART;TZID=Asia/Hong_Kong:20261229T190000
-SUMMARY:Techathon+ hardware review (tentative\, 19:00)
-DESCRIPTION:Tentatively scheduled in the 8 Dec hardware chat; end time an
-  d meeting link not confirmed. Deliverables Kitty listed in the same mes
-  sage ahead of this review: technology landscape analysis (Aumio)\, pate
-  nt review US/EU/HK and China (Aumio and Benjamin)\, prototype proposal 
-  and feasibility v2 (Aumio and Benjamin).
+UID:techathon-hardware-review-20261229@benjamintia
+DESCRIPTION:Moved to Wednesday 30 December evening\, around 18:00\, as Ben
+ jamin confirmed on 28 December\; exact start\, end and meeting link unconf
+ irmed. Supersedes the tentative 29 December review. Deliverables Kitty lis
+ ted: technology landscape analysis (Aumio)\, patent review for US/EU/HK an
+ d China (Aumio and Benjamin)\, prototype proposal and feasibility v2 (Aumi
+ o and Benjamin).
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
