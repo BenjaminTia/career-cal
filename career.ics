@@ -212,16 +212,6 @@ DESCRIPTION:Register interest by 24 Sep 2026 at imperial.ac.uk/study/visit/
  Nov at HKSTP InnoPark.
 END:VEVENT
 BEGIN:VEVENT
-UID:71ee07f2380c4e24b07235ce6535a4be@huawei
-DTSTAMP:20260920T130317Z
-DTSTART;TZID=Asia/Hong_Kong:20261231T235900
-DTEND;TZID=Asia/Hong_Kong:20261231T235900
-SUMMARY:Huawei ICT - preliminary window closes (Oct-Dec)
-DESCRIPTION:Huawei portal schedule: preliminary stage runs Oct-Dec 2026; ex
- act exam date TBA on the portal Notifications tab. Study runs from the Clo
- ud Learning Space (past papers first).
-END:VEVENT
-BEGIN:VEVENT
 UID:d0d8aba57eec5fef75cb98d66565405a@hkmu
 DTSTAMP:20260925T170000Z
 DTSTART;TZID=Asia/Hong_Kong:20260926T140000
