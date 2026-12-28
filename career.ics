@@ -3186,4 +3186,61 @@ DESCRIPTION:Tomorrow
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Red Cross 戰區24 registration DUE Mon 4 Jan 2027 23:59
+DTSTART;TZID=Asia/Hong_Kong:20270104T235900
+DTEND;TZID=Asia/Hong_Kong:20270104T235959
+DTSTAMP:20261228T161859Z
+UID:redcross-warzone24-deadline-20270104@benjamintia
+LOCATION:
+DESCRIPTION:SAO Student Community Engagement email\, 28 Dec 2026 10:54 HKT\
+ , subject: 立刻報名 香港紅十字會實況抉擇劇場 戰區24. Quo
+ ted cutoff: 截止日期：2027年1月4日 (星期一)，晚上11時59分.
+  Optional registration\; no booking made.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 2 hours
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Red Cross 戰區24 — 09:15-11:15
+DTSTART;TZID=Asia/Hong_Kong:20270129T091500
+DTEND;TZID=Asia/Hong_Kong:20270129T111500
+DTSTAMP:20261228T161900Z
+UID:redcross-warzone24-session-20270129@benjamintia
+LOCATION:Hong Kong Red Cross Headquarters\, 7/F\, 19 Hoi Ting Road\, Mong K
+ ok
+DESCRIPTION:SAO Student Community Engagement email\, 28 Dec 2026 10:54 HKT.
+  Optional event\; source states meet 09:15 and dismiss 11:15 on 29 Jan 202
+ 7. Attendance unconfirmed\; no registration made.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 2 hours
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hkmu-angel-fund-2027-spring-deadline@benjamintia
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:HKMU Angel Fund 2027 Spring Cohort application DUE 21 Feb 2027 (TIM
+ E TBC)
+DESCRIPTION:HKMU Startup Fund email\, 28 Dec 2026 14:30 HKT\, subject: [Cal
+ l for Applications] HKMU Angel Fund (2027 Spring Cohort). Exact wording: A
+ pplication Deadline: 21 February 2027. No cutoff time stated. Eligibility 
+ depends on having an eligible startup\; no application made.
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
