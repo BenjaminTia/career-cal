@@ -3162,4 +3162,27 @@ DESCRIPTION:Public education and careers expo at the Hong Kong Convention a
  en/fair-at-a-glance
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Check HKSTP internship portal and applications
+DTSTART;TZID=Asia/Hong_Kong:20261229T140000
+DTEND;TZID=Asia/Hong_Kong:20261229T153000
+DTSTAMP:20261228T065911Z
+UID:hkstp-talent-portal-internships-check-20261229@benjamintia
+LOCATION:
+DESCRIPTION:Recheck the HKSTP page reported unavailable on 28 Dec and look 
+ for suitable AI\, embedded systems and robotics internships. Dashboard and
+  public search were reachable separately\; the exact affected page was not
+  identified. HKSTP Summer Internship 2027 already applied on 1 Dec\; avoid
+  duplicate application. Review any application before submitting.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 2 hours
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
 END:VCALENDAR
