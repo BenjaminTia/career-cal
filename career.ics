@@ -2372,17 +2372,17 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Winter break: NVIDIA DLI deep learning course 1000-1230
-DTSTART;TZID=Asia/Hong_Kong:20261230T100000
-DTEND;TZID=Asia/Hong_Kong:20261230T123000
-DTSTAMP:20261208T100321Z
+SUMMARY:Winter break: NVIDIA robotics simulation course 1400-1630
+DTSTART;TZID=Asia/Hong_Kong:20270101T140000
+DTEND;TZID=Asia/Hong_Kong:20270101T163000
+DTSTAMP:20261230T194805Z
 UID:cert-nvidia-dli-deep-learning-20261230@benjamintia
 LOCATION:Home study\, Hong Kong
-DESCRIPTION:Self-study block for an NVIDIA Deep Learning Institute self-pac
- ed course. NVIDIA issues a DLI certificate for select self-paced courses\,
-  so pick one of the certificate-bearing ones when enrolling on learn.nvidi
- a.com. Free. Two and a half hours is an allowance\, not an official sessio
- n time.
+DESCRIPTION:Free NVIDIA DLI self-paced course: Software-in-the-Loop Testing
+  for Robots With OpenUSD\, Isaac Sim\, and ROS. Two-hour course\; 2.5-hour
+  study allowance. No certificate listed. Sign-in and enrolment required\; 
+ not yet completed. Course: https://learn.nvidia.com/courses/course-detail?
+ course_id=course-v1%3ADLI%2BS-OV-39%2BV1
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Starts in 2 hours
