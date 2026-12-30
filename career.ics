@@ -3830,4 +3830,19 @@ DESCRIPTION:IEEE eNotice <enotice@enotice.ieee.org>\, "CALL FOR PAPERS: I2C
  o paper submitted.
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:techathon-kitty-design-findings-20270114@career-cal
+DTSTAMP:20261230T124329Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Techathon+ (Kitty) design findings meeting - around 14 Jan 2027 (TI
+ ME TBC)
+DESCRIPTION:Benjamin after the 30 Dec 2026 budget review meeting: two weeks
+  to compare the technology alternatives and propose design changes\; next 
+ meeting to present findings. He said around 14 January 2027 and called it 
+ two weeks away. Exactly two weeks after 30 Dec is Wed 13 Jan 2027. Start t
+ ime and venue TBC\; no invitation or confirmation from the group yet.
+CATEGORIES:Techathon
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
