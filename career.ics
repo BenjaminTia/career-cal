@@ -3280,7 +3280,6 @@ DESCRIPTION:Tomorrow
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
-
 BEGIN:VEVENT
 UID:mail-japan-cultural-20261231@hkmu
 DTSTAMP:20261229T000000Z
@@ -3502,7 +3501,6 @@ DESCRIPTION:SAO Student Community Engagement email\, 22 Dec 2026: workshop
  ://hkmu.qualtrics.com/jfe/form/SV_5gr9r7jOPjgX0Ka
 TRANSP:TRANSPARENT
 END:VEVENT
-
 BEGIN:VEVENT
 UID:mail-hkfyg-volunteer-date-20270123@hkmu
 DTSTAMP:20261229T000000Z
@@ -3597,6 +3595,239 @@ SUMMARY:HKFYG English Public Speaking Contest Grand Finals & Award Ceremony
 DESCRIPTION:HKFYG volunteer form\, opened 29 Dec 2026: Grand Finals and Awa
  rd Ceremony on 17 Apr 2027\; venue TBC. Volunteer participation unconfirme
  d\; no shift selected.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:HSBC Global Scholarship 2027/28 - application DUE Fri 8 Jan 18:00
+DTSTART;TZID=Asia/Hong_Kong:20270108T180000
+DTSTAMP:20261229T110543Z
+UID:hsbc-global-scholarship-2027-28-due-20270108@career-cal
+LOCATION:
+DESCRIPTION:SAO (Scholarships) <sao_sch@hkmu.edu.hk>\, "(Reminder: 8 Jan 20
+ 27) HSBC Global Scholarship 2027/28 (For Study Abroad in 2027/28)"\, recei
+ ved 29 Dec 2026 11:12 HKT. Verbatim: "Application Deadline (online applica
+ tion submission to HSBC) 8 January 2027 (HKT 6pm)". Up to HK$300\,000 Glob
+ al Stream or HK$25\,000 Chinese Mainland Stream for a one-year or one-seme
+ ster study experience in 2027/28. Stated basic requirement: preferably CGP
+ A 3.7 or above in 2025/26\, and an active Bachelor degree student in 2027/
+ 28\; apply directly to HSBC without HKMU nomination. Eligibility for this 
+ applicant not verified. No application made.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 2 hours
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:New HKMU student society - briefing registration DUE Wed 6 Jan 23:5
+ 9
+DTSTART;TZID=Asia/Hong_Kong:20270106T235900
+DTEND;TZID=Asia/Hong_Kong:20270106T235959
+DTSTAMP:20261229T110544Z
+UID:hkmu-new-student-society-briefing-reg-due-20270106@career-cal
+LOCATION:
+DESCRIPTION:SAO (Student Organisations & Campus Life Enrichment) <ssa@hkmu.
+ edu.hk>\, "Establishing a New Student Society and Applying for Registratio
+ n"\, received 29 Dec 2026 14:35 HKT. Verbatim: "register for the face-to-f
+ ace briefing session (registration deadline 23:59\, 6 January 2027)\, sche
+ duled for Friday\, 8 January 2027". Open to students interested in foundin
+ g a society for AY2027/28 or reactivating one with no active cabinet in 20
+ 26/27. Optional\; no registration made.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 2 hours
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rotary-global-grant-scholarship-due-20270331@career-cal
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:The Rotary Global Grant Scholarship - application DUE 31 Mar 2027 (
+ TIME TBC)
+DESCRIPTION:Listed in SAO (Scholarships) <sao_sch@hkmu.edu.hk>\, "(Calling 
+ for Applications) External Scholarship Schemes (December 2026)"\, received
+  29 Dec 2026 11:06 HKT\, under "For Further Studies": "The Rotary Global G
+ rant Scholarship" / "Deadline: 31 March 2027". No time stated. Terms\, val
+ ue and eligibility not read\; no application made.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hkmu-new-student-society-briefing-20270108@career-cal
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:New HKMU student society briefing session (optional\, TIME TBC)
+DESCRIPTION:Face-to-face briefing for prospective office bearers\, "schedul
+ ed for Friday\, 8 January 2027" (no time stated). SAO (Student Organisatio
+ ns & Campus Life Enrichment)\, 29 Dec 2026 14:35 HKT\; registration closed
+  23:59\, 6 Jan 2027. Optional\; attendance unconfirmed.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hkmu-new-student-society-application-due-20270129@career-cal
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:New HKMU student society (AY2027/28) - application DUE Fri 29 Jan 2
+ 027 (TIME TBC)
+DESCRIPTION:SAO (Student Organisations & Campus Life Enrichment)\, "Establi
+ shing a New Student Society and Applying for Registration"\, 29 Dec 2026 1
+ 4:35 HKT. Verbatim: "ensure the submission of all required documents to th
+ e Student Affairs Office (SAO) by Friday\, 29 January 2027". Requires the 
+ application form with a budget plan plus an English draft constitution\; n
+ o amendments after the deadline. Optional\; no application made.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hkmu-flag-raising-ceremony-20270104@career-cal
+DTSTAMP:20261229T000000Z
+DTSTART;TZID=Asia/Hong_Kong:20270104T083000
+SUMMARY:HKMU National Flag Raising Ceremony 08:30 (optional\, registration 
+ required)
+DESCRIPTION:HKMU Student Affairs Office\, Invitation to National Flag Raisi
+ ng Ceremony (Jan 2027)\, 29 Dec 2026. Schedule: "8:30 a.m.\, 4 Jan 2027 (M
+ onday)" at Jockey Club Campus. Register via the form in the notice. Option
+ al\; attendance unconfirmed.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hkmu-flag-raising-ceremony-20270111@career-cal
+DTSTAMP:20261229T000000Z
+DTSTART;TZID=Asia/Hong_Kong:20270111T083000
+SUMMARY:HKMU National Flag Raising Ceremony 08:30 (optional\, registration 
+ required)
+DESCRIPTION:HKMU Student Affairs Office\, Invitation to National Flag Raisi
+ ng Ceremony (Jan 2027)\, 29 Dec 2026. Schedule: "8:30 a.m.\, 11 Jan 2027 (
+ Monday)" at Jockey Club Campus. Register via the form in the notice. Optio
+ nal\; attendance unconfirmed.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hkmu-flag-raising-ceremony-20270118@career-cal
+DTSTAMP:20261229T000000Z
+DTSTART;TZID=Asia/Hong_Kong:20270118T083000
+SUMMARY:HKMU National Flag Raising Ceremony 08:30 (optional\, registration 
+ required)
+DESCRIPTION:HKMU Student Affairs Office\, Invitation to National Flag Raisi
+ ng Ceremony (Jan 2027)\, 29 Dec 2026. Schedule: "8:30 a.m.\, 18 Jan 2027 (
+ Monday)" at Jockey Club Campus. Register via the form in the notice. Optio
+ nal\; attendance unconfirmed.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hkmu-flag-raising-ceremony-20270125@career-cal
+DTSTAMP:20261229T000000Z
+DTSTART;TZID=Asia/Hong_Kong:20270125T083000
+SUMMARY:HKMU National Flag Raising Ceremony 08:30 (optional\, registration 
+ required)
+DESCRIPTION:HKMU Student Affairs Office\, Invitation to National Flag Raisi
+ ng Ceremony (Jan 2027)\, 29 Dec 2026. Schedule: "8:30 a.m.\, 25 Jan 2027 (
+ Monday)" at Jockey Club Campus. Register via the form in the notice. Optio
+ nal\; attendance unconfirmed.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hkmu-flag-raising-ceremony-20270101@career-cal
+DTSTAMP:20261229T000000Z
+DTSTART;TZID=Asia/Hong_Kong:20270101T100000
+SUMMARY:HKMU National Flag Raising Ceremony 10:00 (registration closed 23 D
+ ec)
+DESCRIPTION:SAO <sao@hkmu.edu.hk>\, "Invitation to Flag-raising Ceremony on
+  1 Jan 2027" (7 Dec 2026) and "Gentle reminder" (18 Dec 2026): 1 January 2
+ 027 (Friday)\, 10:00\, Jockey Club Campus\, check in by 09:45 with the con
+ firmation email\, business attire\, reception from 09:15. Registration clo
+ sed 23 December 2026\, so attendance is unconfirmed\; no booking made.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SAO LEGO Serious Play career workshop 10:00-12:00 (optional)
+DTSTART;TZID=Asia/Hong_Kong:20270122T100000
+DTEND;TZID=Asia/Hong_Kong:20270122T120000
+DTSTAMP:20261230T110539Z
+UID:sao-legoseriousplay-workshop-20270122@career-cal
+LOCATION:Active Learning Space\, 1/F\, Stanley Ho Library\, Main Campus\, H
+ KMU
+DESCRIPTION:SAO (Student Career Development) <career@hkmu.edu.hk>\, "[Don't
+  Miss Out!] Visualising Your Career Path and Professional Resilience via L
+ EGO Serious Play Workshop"\, received 30 Dec 2026 16:34 HKT. Verbatim: "Da
+ te 22 Jan 2027 (Fri)" / "Time 10:00 am-12:00 pm" / "Venue Active Learning 
+ Space\, 1/F\, Stanley Ho Library\, Main Campus" / "Application deadline 15
+  Jan 2027 (Fri)" / "A confirmation email will be sent to successful applic
+ ants on or before 18 Jan 2027." Free\, with a HK$50 deposit refunded after
+  the workshop unless a confirmed registrant is absent without a valid reas
+ on. Optional\; no registration made and attendance unconfirmed.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 2 hours
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sao-legoseriousplay-registration-due-20270115@career-cal
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:SAO LEGO Serious Play workshop - registration DUE Fri 15 Jan (TIME 
+ TBC)
+DESCRIPTION:Registration cutoff for the SAO LEGO Serious Play career worksh
+ op on 22 Jan 2027\, 10:00-12:00\, Active Learning Space\, 1/F Stanley Ho L
+ ibrary\, Main Campus. SAO (Student Career Development) <career@hkmu.edu.hk
+ > mail received 30 Dec 2026 16:34 HKT. Verbatim: "Application deadline 15 
+ Jan 2027 (Fri)". The mail prints the date only\, so the marker is all-day.
+  Optional\; no registration made.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:govt-student-finance-fasp-nlsps-2026-27-apply-20270115@career-cal
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Government student finance FASP/NLSPS 2026/27 - application DUE Fri
+  15 Jan 2027 (TIME TBC)
+DESCRIPTION:SAO (Financial Assistance) <sao_sfs@hkmu.edu.hk>\, "政府資
+ 助計劃申請 Application for Government Financial Assistance Schemes 20
+ 26/27"\, received 18 Sep 2026 14:57 HKT. Verbatim: 「請注意，以上
+ 資助計劃的截止申請日期為2027年1月15日(星期五)。由於
+ 審批需時，政府學生資助處建議申請人及早遞交申請。
+ 」 Covers FASP (means-tested grant/loan) and NLSPS (non-means-tested loan
+ ) for 2026/27\, applied for on the eWFSFAA portal. The mail states no cloc
+ k time\, so the marker is all-day. Check current eligibility before applyi
+ ng. No application made.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-i2cwn-2027-cfp-submission-20270107@career-cal
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:IEEE I2CWN 2027 Call for Papers - submission DUE Thu 7 Jan 2027 (TI
+ ME TBC)
+DESCRIPTION:IEEE eNotice <enotice@enotice.ieee.org>\, "CALL FOR PAPERS: I2C
+ WN 2027 - IEEE INTERNATIONAL CONFERENCE"\, received 30 Dec 2026 12:18 HKT.
+  Verbatim: "Paper Submission Deadline: 07 th Jan 2027" / "Acceptance Notif
+ ication: 07 th Feb 2027" / "Conference Dates: 5-6 March 2027". Internation
+ al Conference on Convergence in Wireless and Computing Communications\, Rh
+ ythm Lonavala Resort\, Maharashtra\, India\; technically co-sponsored by I
+ EEE Maharashtra Section. Minimum paper length 6 pages\, IEEE conference ma
+ nuscript format. The mail prints a date only\, so the marker is all-day. N
+ o paper submitted.
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
