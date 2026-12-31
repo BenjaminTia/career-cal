@@ -3846,6 +3846,251 @@ CATEGORIES:Techathon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:HKMU Hackathon 2027 Finale-cum-Closing Ceremony 14:30-17:30 (option
+ al)
+DTSTART;TZID=Asia/Hong_Kong:20270107T143000
+DTEND;TZID=Asia/Hong_Kong:20270107T173000
+DTSTAMP:20261231T110432Z
+UID:hkmu-hackathon-2027-finale-20270107@career-cal
+LOCATION:F0201 Jockey Club Grand Theatre\, Jockey Club Institute of Healthc
+ are\, HKMU
+DESCRIPTION:HKMU SAO (Student Entrepreneurship) <saomc@hkmu.edu.hk>\, "Invi
+ tation to HKMU Hackathon 2027 Finale-cum-Closing Ceremony"\, 31 Dec 2026 1
+ 1:58 HKT. Verbatim: "7 January 2027 (Thursday)" / "14:30 - 17:30 (Please a
+ rrive by 14:20)" / "F0201 Jockey Club Grand Theatre\, Jockey Club Institut
+ e of Healthcare". Open invitation to all students to watch the final pitch
+ es and award presentation\; mainly English except the pitching session. Op
+ tional spectator event\; nothing registered.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 2 hours
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:HKMU New Zealand Internship Programme 2027 - 2nd online info sessio
+ n (Zoom) 15:30-16:30 (optional)
+DTSTART;TZID=Asia/Hong_Kong:20270113T153000
+DTEND;TZID=Asia/Hong_Kong:20270113T163000
+DTSTAMP:20261231T110433Z
+UID:nz-internship-2027-second-info-session-20270113@career-cal
+LOCATION:Online (Zoom\; details sent to registrants by 12 Jan 2027)
+DESCRIPTION:HKMU SAO (Student Career Development) <career@hkmu.edu.hk>\, "[
+ 2nd info session for NZ internship] HKMU Overseas Internship Programme 202
+ 7 (Japan & New Zealand)"\, 31 Dec 2026 11:08 HKT. Verbatim: "13 January 20
+ 27 (Wed)" / "3:30 pm - 4:30 pm" / "English" / "Registration: [LINK] Deadli
+ ne: 10 January 2027 (Sun)" / "Zoom details will be sent via student email 
+ to registrants by 12 January 2027." Second session for the New Zealand str
+ eam\; the registration deadline has its own marker on this feed\, and the 
+ programme application deadline (17 Jan 2027 23:59) is already on this feed
+ . Optional\; nothing registered.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 2 hours
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nz-internship-2027-info-session-reg-due-20270110@career-cal
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:HKMU NZ Internship 2027 2nd info session - registration DUE Sun 10 
+ Jan 2027 (TIME TBC)
+DESCRIPTION:HKMU SAO (Student Career Development) <career@hkmu.edu.hk>\, "[
+ 2nd info session for NZ internship] HKMU Overseas Internship Programme 202
+ 7 (Japan & New Zealand)"\, 31 Dec 2026 11:08 HKT. Verbatim: "Registration:
+  [LINK] Deadline: 10 January 2027 (Sun)". The session itself is 13 January
+  2027\, 3:30-4:30 pm\, online. Optional\; nothing registered.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:highspeed-rail-youth-2027-registration-due-20270104@career-cal
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:2027 高鐵青年號 (Hangzhou / Guilin tours) - registration DUE M
+ on 4 Jan 2027 (TIME TBC)
+DESCRIPTION:HKMU SAO (Student Career Development) <career@hkmu.edu.hk>\, "
+ 【誠邀參加】2027「高鐵青年號──杭州與桂林考察」"\, 
+ 31 Dec 2026 12:12 HKT. Verbatim: "報名截止日期: 2027年1月4日 (星
+ 期一)". Two separate tours\, one form: 2027「高鐵青年號——創
+ 見未來杭州行」28 Mar-1 Apr 2027 (5 days 4 nights\, HK$2\,500 genera
+ l or HK$500 for eligible grassroots youth) and 2027「高鐵青年號—
+ —綠色文旅桂林行」12-15 May 2027 (4 days 3 nights\, HK$2\,000 or 
+ HK$500). Eligibility: nominated by school or organiser\, aged 14-25. Manda
+ tory briefing and training day: 6 Mar 2027 (Hangzhou) and 24 Apr 2027 (Gui
+ lin). Registration link is in the mail. Optional\; nothing registered.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:outwardbound-oita-apply-due-20270214@career-cal
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Outward Bound HK Outdoor Instructor Training Academy - application 
+ DUE Sun 14 Feb 2027 (TIME TBC)
+DESCRIPTION:HKMU SAO (Student Career Development) <career@hkmu.edu.hk> forw
+ arding external Outward Bound Hong Kong\, "Outward Bound Hong Kong - Outdo
+ or Instructor Trainee"\, 31 Dec 2026 09:55 HKT. Verbatim: "Application of 
+ OITA (deadline: 14 Feb\, 2027)" / "Selection Period: 1st round (1-day): 28
+  Feb 2027 (Sun)\; 2nd round (2-day-1-night): 6-7 Mar 2027 (Sat - Sun)". A 
+ five-month intensive outdoor instructor training programme\; application i
+ s a form plus a medical form. Two information sessions on 23 Jan 2027 have
+  their own markers on this feed. Full-time outdoor-instructor training\, n
+ ot an engineering role. Optional\; nothing applied for.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ygh-rural-revitalisation-exchange-apply-due-20270221@career-cal
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:YGH 鄉村振興交流活動 Guangzhou - application DUE Sun 21 Feb
+  2027 (TIME TBC)
+DESCRIPTION:HKMU SAO Student Community Engagement <saoce@hkmu.edu.hk> forwa
+ rding the external organiser 香港廣州青年總會 (YGH)\, "[誠邀申
+ 請] YGH鄉村振興交流活動 (2027年3月26日至29日)"\, 31 Dec 2026
+  10:45 HKT. Verbatim: "日期：2027年3月26-29日" / "地點：廣州" /
+  "報名截止：2027年2月21日" / eligibility "年齡介乎18-30歲" an
+ d either Hong Kong permanent resident or a Hong Kong resident who is a ful
+ l-time Hong Kong student. Needs an electronic copy of the student card. SA
+ O states the programme is run and owned by the external party. Optional vo
+ lunteer exchange\; nothing registered.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pcim-asia-shenzhen-2027-cfp-submission-due-20270304@career-cal
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:PCIM Asia Shenzhen 2027 Call for Papers - submission DUE Thu 4 Mar 
+ 2027 (TIME TBC)
+DESCRIPTION:"Zuo\, Zoe (TG Shanghai)" <zoe.zuo@china.messefrankfurt.com>\, 
+ "Happy New Year & Thank you for being part of PCIM Asia Shenzhen 2026"\, 3
+ 1 Dec 2026 10:42 HKT. Verbatim: "Submission Deadline: March 4" / "Conferen
+ ce Dates: August 25-27" / "Location: Shanghai New International Expo Centr
+ e". The mail prints the deadline and the conference dates without a year\;
+  read as 2027 for both\, 4 March and 25-27 August. Power electronics confe
+ rence\; paper or abstract submitted through the organiser form linked in t
+ he mail.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:highspeed-rail-youth-2027-hangzhou-tour-20270328@career-cal
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270402
+SUMMARY:2027 高鐵青年號 — 創見未來杭州行 (Hangzhou tour) 28 M
+ ar-1 Apr (optional\, unconfirmed)
+DESCRIPTION:HKMU SAO (Student Career Development) <career@hkmu.edu.hk>\, "
+ 【誠邀參加】2027「高鐵青年號──杭州與桂林考察」"\, 
+ 31 Dec 2026 12:12 HKT. Verbatim: "日期: 2027年3月28日至4月1日（5
+ 日4夜，星期日至四）" / "地點: 浙江省杭州市" / "一般參
+ 加者：港幣2\,500元". Mandatory briefing and training day on 6 March 
+ 2027 (Saturday\, morning and afternoon\, exact times to be announced). Reg
+ istration closes 4 Jan 2027 and has its own marker on this feed. Optional\
+ ; attendance unconfirmed and nothing registered.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:highspeed-rail-youth-2027-guilin-tour-20270512@career-cal
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270516
+SUMMARY:2027 高鐵青年號 — 綠色文旅桂林行 (Guilin tour) 12-15 
+ May (optional\, unconfirmed)
+DESCRIPTION:HKMU SAO (Student Career Development) <career@hkmu.edu.hk>\, "
+ 【誠邀參加】2027「高鐵青年號──杭州與桂林考察」"\, 
+ 31 Dec 2026 12:12 HKT. Verbatim: "日期: 2027年5月12日至5月15日（4
+ 日3夜，星期三至六）" / "地點: 廣西壯族自治區桂林市" /
+  "一般參加者：港幣2\,000元". Mandatory briefing and training day 
+ on 24 April 2027 (Saturday\, afternoon\, exact time to be announced). Regi
+ stration closes 4 Jan 2027 and has its own marker on this feed. Optional\;
+  attendance unconfirmed and nothing registered.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ygh-rural-revitalisation-exchange-20270326@career-cal
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270330
+SUMMARY:YGH 鄉村振興交流活動 Guangzhou 26-29 Mar 2027 (optional\, u
+ nconfirmed)
+DESCRIPTION:HKMU SAO Student Community Engagement <saoce@hkmu.edu.hk> forwa
+ rding the external organiser 香港廣州青年總會 (YGH)\, "[誠邀申
+ 請] YGH鄉村振興交流活動 (2027年3月26日至29日)"\, 31 Dec 2026
+  10:45 HKT. Verbatim: "日期：2027年3月26-29日" / "地點：廣州". 
+ Itinerary printed: 廣州國家版本館\, 越秀風行國家級田園綜
+ 合體\, 義教手工工作坊\, a local tertiary institution visit. Appli
+ cation closes 21 Feb 2027 and has its own marker on this feed. Overlaps th
+ e Hangzhou 高鐵 tour (28 Mar-1 Apr). Optional\; attendance unconfirmed a
+ nd nothing registered.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Outward Bound OITA information session (on-site) 09:30-11:30 (optio
+ nal)
+DTSTART;TZID=Asia/Hong_Kong:20270123T093000
+DTEND;TZID=Asia/Hong_Kong:20270123T113000
+DTSTAMP:20261231T110439Z
+UID:outwardbound-oita-info-session-onsite-20270123@career-cal
+LOCATION:Jockey Club Ah Kung Wan Outward Bound Training Centre
+DESCRIPTION:HKMU SAO (Student Career Development) <career@hkmu.edu.hk> forw
+ arding external Outward Bound Hong Kong\, "Outward Bound Hong Kong - Outdo
+ or Instructor Trainee"\, 31 Dec 2026 09:55 HKT. Verbatim: "Information ses
+ sion: 23 Jan 2027\, Sat (9:30-11:30)". A separate online Zoom session runs
+  the same day at 14:00 and has its own marker. Programme application deadl
+ ine 14 Feb 2027. Optional\; nothing registered.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 2 hours
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Outward Bound OITA information session (Zoom) 14:00 - end time is a
+ n allowance
+DTSTART;TZID=Asia/Hong_Kong:20270123T140000
+DTEND;TZID=Asia/Hong_Kong:20270123T150000
+DTSTAMP:20261231T110440Z
+UID:outwardbound-oita-info-session-zoom-20270123@career-cal
+LOCATION:Online (Zoom)
+DESCRIPTION:HKMU SAO (Student Career Development) <career@hkmu.edu.hk> forw
+ arding external Outward Bound Hong Kong\, "Outward Bound Hong Kong - Outdo
+ or Instructor Trainee"\, 31 Dec 2026 09:55 HKT. Verbatim: "Online Zoom inf
+ ormation session: 23 Jan 2027\, Sat (14:00)" - the mail gives a start time
+  only\, so the 15:00 end is an allowance. Registration link for the Zoom s
+ ession is in the mail. A separate on-site session runs the same morning at
+  09:30. Programme application deadline 14 Feb 2027. Optional\; nothing reg
+ istered.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 2 hours
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:09:00-17:00 Young Academy of Sciences Summit (attendance unconfirme
  d)
 DTSTART;TZID=Asia/Hong_Kong:20270106T090000
