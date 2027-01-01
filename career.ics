@@ -3845,4 +3845,27 @@ DESCRIPTION:Benjamin after the 30 Dec 2026 budget review meeting: two weeks
 CATEGORIES:Techathon
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:09:00-17:00 Young Academy of Sciences Summit (attendance unconfirme
+ d)
+DTSTART;TZID=Asia/Hong_Kong:20270106T090000
+DTEND;TZID=Asia/Hong_Kong:20270106T170000
+DTSTAMP:20270101T120843Z
+UID:yass-4th-summit-20270106@benjamintia
+LOCATION:Charles K. Kao Auditorium\, Hong Kong Science Park
+DESCRIPTION:4th Young Academy of Sciences Summit. Registration and undergra
+ duate eligibility unconfirmed\; fee unknown. Organiser registration link r
+ eturned 404 when checked. Event details: https://yass-hk.org/ and https://
+ www.instagram.com/yashk_hk/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 2 hours
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
 END:VCALENDAR
