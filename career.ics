@@ -2372,17 +2372,16 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Winter break: NVIDIA robotics simulation course 1400-1630
-DTSTART;TZID=Asia/Hong_Kong:20270101T140000
-DTEND;TZID=Asia/Hong_Kong:20270101T163000
-DTSTAMP:20261230T194805Z
+SUMMARY:Isaac Sim: Getting Started learning path 1400-1800
+DTSTART;TZID=Asia/Hong_Kong:20270102T140000
+DTEND;TZID=Asia/Hong_Kong:20270102T180000
+DTSTAMP:20270101T153245Z
 UID:cert-nvidia-dli-deep-learning-20261230@benjamintia
 LOCATION:Home study\, Hong Kong
-DESCRIPTION:Free NVIDIA DLI self-paced course: Software-in-the-Loop Testing
-  for Robots With OpenUSD\, Isaac Sim\, and ROS. Two-hour course\; 2.5-hour
-  study allowance. No certificate listed. Sign-in and enrolment required\; 
- not yet completed. Course: https://learn.nvidia.com/courses/course-detail?
- course_id=course-v1%3ADLI%2BS-OV-39%2BV1
+DESCRIPTION:Free NVIDIA Physical AI learning path: Getting Started With Isa
+ ac Sim (4-6 h). First of three: Isaac Sim\, Isaac Lab\, then Isaac ROS. No
+  certificate. Path: https://docs.nvidia.com/learning/physical-ai/getting-s
+ tarted-with-isaac-sim/latest/index.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Starts in 2 hours
@@ -4079,6 +4078,51 @@ DESCRIPTION:HKMU SAO (Student Career Development) <career@hkmu.edu.hk> forw
  ession is in the mail. A separate on-site session runs the same morning at
   09:30. Programme application deadline 14 Feb 2027. Optional\; nothing reg
  istered.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 2 hours
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Isaac Lab: Getting Started learning path 1400-1800
+DTSTART;TZID=Asia/Hong_Kong:20270105T140000
+DTEND;TZID=Asia/Hong_Kong:20270105T180000
+DTSTAMP:20270101T153250Z
+UID:nvidia-isaac-lab-getting-started-20270105@career-cal
+LOCATION:Home study\, Hong Kong
+DESCRIPTION:Free NVIDIA Physical AI learning path: Getting Started With Isa
+ ac Lab (4-7 h). Second of three: Isaac Sim\, Isaac Lab\, then Isaac ROS. N
+ o certificate. Path: https://docs.nvidia.com/learning/physical-ai/getting-
+ started-with-isaac-lab/latest/index.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 2 hours
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Isaac ROS: Getting Started learning path 1000-1300
+DTSTART;TZID=Asia/Hong_Kong:20270107T100000
+DTEND;TZID=Asia/Hong_Kong:20270107T130000
+DTSTAMP:20270101T153254Z
+UID:nvidia-isaac-ros-getting-started-20270107@career-cal
+LOCATION:Home study\, Hong Kong
+DESCRIPTION:Free NVIDIA Physical AI learning path: Getting Started With Isa
+ ac ROS (2-3 h). Third of three: Isaac Sim\, Isaac Lab\, then Isaac ROS. No
+  certificate. Finishes 13:00\; HKMU Hackathon finale at 14:30. Path: https
+ ://docs.nvidia.com/learning/physical-ai/getting-started-with-isaac-ros/lat
+ est/index.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Starts in 2 hours
