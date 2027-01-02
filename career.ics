@@ -4157,4 +4157,27 @@ DESCRIPTION:Tomorrow
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Diabetic foot community screening (10:00–18:00)
+DTSTART;TZID=Asia/Hong_Kong:20270110T100000
+DTEND;TZID=Asia/Hong_Kong:20270110T180000
+DTSTAMP:20270102T135040Z
+UID:hksec-screening-20270110-kennedy-town@benjamintia
+LOCATION:Kennedy Town Community Complex
+DESCRIPTION:Team chat on 25–27 November 2026 listed this 10 January 2027 
+ session at 10:00–18:00 with a one-hour lunch break. The chat included th
+ e session among the options selected by a team member\; attendance and any
+  registration are not independently confirmed. Source: supplied HKSEC What
+ sApp export.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 2 hours
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
 END:VCALENDAR
